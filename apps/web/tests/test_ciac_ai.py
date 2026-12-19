@@ -7,7 +7,7 @@ client = TestClient(app)
 def test_ciac_ai_landing_page_is_served():
     r = client.get("/ciac-ai/")
     assert r.status_code == 200
-    assert "CIAC AI" in r.text
+    assert "Capire gli LLM e gli Agenti" in r.text
 
 
 def test_ciac_ai_without_slash_redirects():
