@@ -249,9 +249,9 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .head .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:var(--serif);font-style:italic;font-size:25px;color:var(--ink2)}
 .agent{position:relative;height:400px}
 .agent .lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.agent .lines path{fill:none;stroke:var(--jade);stroke-width:3;stroke-dasharray:6 8;opacity:.35;transition:opacity .3s,stroke-width .3s}
-.agent .lines path.hot{opacity:1;stroke-width:5;stroke-dasharray:none}
-.agent .lines .flow{stroke:var(--ink2);opacity:1;stroke-dasharray:none;stroke-width:3}
+.agent .lines>path{fill:none;stroke:var(--jade);stroke-width:3;stroke-dasharray:6 8;opacity:.35;transition:opacity .3s,stroke-width .3s}
+.agent .lines>path.hot{opacity:1;stroke-width:5;stroke-dasharray:none;marker-start:url(#am);marker-end:url(#am)}
+.agent .lines>.flow{stroke:var(--ink2);opacity:1;stroke-dasharray:none;stroke-width:3}
 .agent .obj{position:absolute;left:0;top:138px}
 .orbw{position:absolute;left:290px;top:90px;width:160px;height:160px;transform-style:preserve-3d}
 .orb{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#5FD3B1 0%,var(--jade) 45%,var(--jade-d) 100%);display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:27px}
@@ -309,6 +309,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .it .n{font-family:var(--mono);font-weight:700;font-size:19px;padding-top:3px}
 .col.l .it .n{color:var(--blue)}.col.r .it .n{color:var(--jade)}
 .it p{font-size:24px;line-height:1.3}
+.readiness{margin:2px 0 12px;font-size:14.5px}
 
 /* ================= REGOLA D'ORO (slide 9) ================= */
 .s8{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
@@ -338,8 +339,10 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .bub.u{margin-left:44px;background:var(--ink);color:var(--paper);border-bottom-right-radius:4px;font-weight:600}
 .bub.a{margin-right:40px;background:var(--paper2);border-bottom-left-radius:4px;font-size:18.5px;line-height:1.3}
 .bub.a small{display:block;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red-t);margin-bottom:4px}
-.cx .bub.a.step.on{transition-delay:2.4s}
-.cx .cx-take.step.on{transition-delay:3.4s}
+.cx .bub.a.step.on{transition-delay:4.4s}
+.cx .cx-take.step.on{transition-delay:5.2s}
+.cx .cx-tag.step.on{transition-delay:2.2s}
+.cx .cb.c-ans.step.on{animation-delay:1.4s}
 .reduce .cx .step.on{transition-delay:0s}
 .meter{padding:0 2px}
 .meter .mt{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
@@ -359,6 +362,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .cx-right .ptag{color:var(--ink2);margin-bottom:10px}
 .cx-doc{position:relative;padding-left:42px;padding-right:10px;display:flex;flex-direction:column;gap:10px;transform-style:preserve-3d;transform:rotateY(4deg);transform-origin:0 50%}
 .reduce .cx-doc{transform:none}
+.cx-doc.tighter{gap:7px}
 .cx-doc::before{content:"";position:absolute;left:6px;top:2px;bottom:2px;width:20px;border:3px solid var(--ink);border-right:none;border-radius:12px 0 0 12px;transition:opacity .3s}
 .cx-doc:not(:has(.cb.on))::before{opacity:0}
 .cb.step{opacity:1;transform:none;display:none}
@@ -394,7 +398,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .cx-doc .cb{transition:padding .4s}
 .tight .c-sys .cb-x,.tight .c-mem .cb-x,.tight .c-tool .cb-x,
 .tight .c-sys .cb-h p,.tight .c-mem .cb-h p,.tight .c-tool .cb-h p,
-.tighter .c-conv .cb-h p,.tighter .c-ast .cb-h p,.tighter .c-ast .cx-tag,.tighter .c-ast .caret,.tightest .c-res .cb-h p{display:none}
+.tighter .c-conv .cb-h p,.tighter .c-ast .cb-h p,.tighter .c-ast .cx-tag,.tighter .c-ast .caret{display:none}
 .tight .c-sys,.tight .c-mem,.tight .c-tool{padding-top:5px;padding-bottom:5px;grid-template-columns:1fr}
 .tight .c-sys .cb-h b::after,.tight .c-mem .cb-h b::after,.tight .c-tool .cb-h b::after{content:" …";color:var(--ink2);font-weight:500}
 
@@ -475,7 +479,7 @@ aside.notes{display:none}
    <div class="p3">
     <div class="badge z1"><i></i>Formazione per il Terzo Settore · CIAC</div>
     <h1 class="z2"><span>Capire gli <span class="c-blue" style="display:inline">LLM</span></span><span class="w2">e gli <span class="c-jade" style="display:inline">Agenti</span></span></h1>
-    <p class="sub z1">Come funzionano <em>davvero</em> e come possono aiutare nel lavoro di accoglienza</p>
+    <p class="sub z1">Come funziona <em>davvero</em> l'IA generativa (gli LLM) e come può aiutare nel lavoro di accoglienza</p>
     <div class="hint"><span class="kbd">→</span> avanti <span class="kbd">F</span> schermo intero <span class="kbd">N</span> note</div>
    </div>
    <div class="cover-vis z1">
@@ -490,7 +494,7 @@ aside.notes{display:none}
 <!-- ======================= 2 ======================= -->
 <section class="slide" data-title="Perché capire «come è fatto» cambia tutto">
  <div class="tilt">
-  <div class="kicker"><b>01</b> Perché capire «come è fatto» cambia tutto</div>
+  <div class="kicker"><b>02</b> Perché capire «come è fatto» cambia tutto</div>
   <h2 class="z1">Un unicum tecnologico</h2>
   <p class="s2-msg z1">Con un'auto o un foglio di calcolo non serve sapere come funziona il motore. <mark>Con gli LLM sì.</mark></p>
   <div class="s2-cols p3">
@@ -521,7 +525,7 @@ aside.notes{display:none}
   <div class="take step z1" data-step="3">
    <p>Senza capire come sono stati addestrati, si fanno <strong>due errori opposti</strong>:</p>
    <div class="err">
-    <div class="e b">Fidarsi troppo<small>antropomorfizzarli</small></div>
+    <div class="e b">Fidarsi troppo<small>trattarli come persone</small></div>
     <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M6 12h48M12 5l-7 7 7 7M48 5l7 7-7 7" stroke="var(--lime)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <div class="e">Scartarli<small>alla prima allucinazione</small></div>
    </div>
@@ -533,7 +537,7 @@ aside.notes{display:none}
 <!-- ======================= 3 ======================= -->
 <section class="slide" data-title="Fase 1 — Il Pre-training" data-scene="nextword">
  <div class="tilt">
-  <div class="kicker"><b>02</b> Fase 1 — Il Pre-training · come impara il mondo</div>
+  <div class="kicker"><b>03</b> Fase 1 — Il Pre-training · come impara il mondo</div>
   <h2 class="z1" style="font-size:47px;max-width:none">Pre-training: leggere il mondo per prevedere la parola successiva</h2>
   <p class="lead" style="font-size:26px;margin-top:10px">Un LLM <strong>non è un database di fatti veri</strong>, ma un <mark>motore di previsione statistica del linguaggio</mark>.</p>
   <div class="s3-mid p3">
@@ -544,13 +548,14 @@ aside.notes{display:none}
     <div class="nw-foot">sceglie la parola più probabile, poi ricomincia</div>
    </div>
    <div class="panel z1" id="corp">
-    <div class="ptitle"><span>Di cosa è fatto il corpus di addestramento</span><span>quota stimata</span></div>
+    <div class="ptitle"><span>Di cosa sono fatti i testi di addestramento</span><span>quota stimata</span></div>
     <div style="margin-top:8px">
      <div class="corp-row"><div><b>Web curato e iper-filtrato</b><span>solo la parte informativa, senza spam né duplicati</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:50"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:50;--b:65"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~50–65%</span></div></div>
      <div class="corp-row"><div><b>Codice e testi tecnici</b><span>allena logica e ragionamento strutturato</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:15;--c:var(--blue-d);--ct:#3A47A8;--cr:#0B145F"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:15;--b:25"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~15–25%</span></div></div>
      <div class="corp-row"><div><b>Dati sintetici e riscritti</b><span>testi riorganizzati in stile «libro di testo»</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#5866E0;--ct:#8A94EA;--cr:#3644C9"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:25"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–25%</span></div></div>
      <div class="corp-row"><div><b>Scienza, PDF, libri, trascrizioni</b><span>manuali, atti, articoli e parlato naturale</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#2A2A33;--ct:#55555F;--cr:#111116"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:20"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–20%</span></div></div>
     </div>
+    <div class="nw-foot" style="margin-top:10px">Stime indicative. Testi in gran parte in inglese: ci tornerà utile sulle lingue.</div>
    </div>
   </div>
   <div class="s3-cards p3">
@@ -572,9 +577,9 @@ aside.notes{display:none}
  <div class="tilt">
   <div class="s4 p3">
    <div class="p3">
-    <div class="kicker"><b>03</b> Fase 2 — Il Post-training · da biblioteca ad assistente</div>
+    <div class="kicker"><b>04</b> Fase 2 — Il Post-training · da biblioteca ad assistente</div>
     <h2 class="z1" style="font-size:52px">Post-training: imparare a conversare e seguire istruzioni</h2>
-    <p class="lead">È questa fase che rende il modello <strong>utile</strong>, ma introduce i suoi <mark>difetti più subdoli</mark>.</p>
+    <p class="lead">È questa fase che lo trasforma in un assistente <strong>utile</strong>, ma restano <mark>due limiti decisivi</mark>: uno nasce qui, l'altro è nella sua natura.</p>
     <div class="blk pos step z1" data-step="1">
      <h4><svg class="ico"><use href="#i-check"/></svg>Il lato positivo</h4>
      <p>Addestrato con feedback umano a dialogare, seguire regole complesse, assumere ruoli e restare sicuro — tutto parlando in linguaggio naturale.</p>
@@ -609,7 +614,7 @@ aside.notes{display:none}
 <!-- ======================= 5 ======================= -->
 <section class="slide" data-title="Cosa succede davvero alla tua richiesta" data-scene="ctx">
  <div class="tilt">
-  <div class="kicker"><b>04</b> Dentro la scatola — cosa riceve davvero il modello</div>
+  <div class="kicker"><b>05</b> Dentro la scatola — cosa riceve davvero il modello</div>
   <h2 class="z1" style="font-size:46px;max-width:none">Cosa succede davvero alla tua richiesta</h2>
   <div class="cx p3" id="ctx">
    <div class="cx-left p3">
@@ -617,7 +622,7 @@ aside.notes{display:none}
     <div class="chatw z2">
      <div class="chat-bar"><i></i><i></i><i></i><span>Assistente IA</span></div>
      <div class="bub u">Qual è la procedura attuale per la richiesta del permesso di soggiorno a Parma?</div>
-     <div class="bub a step" data-step="8"><small>risposta illustrativa</small>Di solito: kit postale, poi appuntamento in Questura per le impronte. Verifica sul sito ufficiale.</div>
+     <div class="bub a step" data-step="6"><small>risposta illustrativa</small>Di solito: kit postale, poi appuntamento in Questura per le impronte. Verifica sul sito ufficiale.</div>
     </div>
     <div class="meter z1" aria-label="Quanto pesa la tua domanda nel testo che riceve il modello">
      <div class="mt"><span>Testo al modello</span><b id="cxCount">14 parole</b></div>
@@ -626,12 +631,12 @@ aside.notes{display:none}
       <i class="step" data-step="2" style="--c:var(--red);--w:4%"></i>
       <i class="step" data-step="3" style="--c:var(--jade);--w:8%"></i>
       <i class="q"></i>
-      <i class="step" data-step="7" style="--c:var(--jade-d);--w:27%"></i>
-      <i class="step" data-step="8" style="--c:var(--blue-d);--w:2%"></i>
+      <i class="step" data-step="6" style="--c:var(--jade-d);--w:27%"></i>
+      <i class="step" data-step="6" style="--c:var(--blue-d);--w:2%;transition-delay:1.4s"></i>
      </div>
      <div class="mq"><i></i><span>la tua domanda: <b>14 parole</b> <span id="cxPct"></span></span></div>
     </div>
-    <div class="cx-take step z1" data-step="8"><b>Il modello vede un unico, lungo testo.</b> La tua domanda ne è una piccola parte; il resto lo aggiunge il software. E la sua «memoria» è testo reincollato a ogni messaggio.</div>
+    <div class="cx-take step z1" data-step="6"><b>Il modello vede un unico, lungo testo.</b> La tua domanda ne è una piccola parte; il resto lo aggiunge il software. E la sua «memoria» è testo reincollato a ogni messaggio.</div>
    </div>
    <div class="cx-right p3">
     <div class="ptag"><svg class="ico" style="font-size:22px"><use href="#i-doc"/></svg>Ciò che il modello riceve davvero: un unico testo</div>
@@ -655,14 +660,14 @@ aside.notes{display:none}
      <div class="cb c-ast step" data-step="5">
       <div class="cb-h"><span class="cb-n">5</span><div><b>Tocca al modello</b><p>Da qui continua il testo, una parola alla volta.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|inizio|&gt;assistente</span><span class="call" id="cxCall"></span><span class="caret"></span>
-       <div class="cx-tag step" data-step="6"><svg class="ico"><use href="#i-search"/></svg>Non è ancora la risposta: chiede al software di cercare.</div>
+       <div class="cx-tag step" data-step="5"><svg class="ico"><use href="#i-search"/></svg>Non è ancora la risposta: chiede al software di cercare.</div>
       </div>
      </div>
-     <div class="cb c-res step" data-step="7">
+     <div class="cb c-res step" data-step="6">
       <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-search"/></svg></span><div><b>Risultato della ricerca</b><p>Il software esegue la ricerca e incolla il risultato in fondo allo stesso testo.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|risultato|&gt;</span>[1] Questura di Parma, permessi di soggiorno: moduli, kit postale, appuntamento… [2] Portale immigrazione: come compilare il kit… <span class="flag">estratti di esempio</span></div>
      </div>
-     <div class="cb c-ans step" data-step="8">
+     <div class="cb c-ans step" data-step="6">
       <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-chat"/></svg></span><div><b>Solo ora, la risposta</b><p>Il modello rilegge tutto, ricerca compresa, e scrive.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|inizio|&gt;assistente</span><span class="flag" style="margin:0 0 0 2px">illustrativa</span><br><span class="t" id="cxAns"></span><span class="caret"></span></div>
      </div>
@@ -670,13 +675,13 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">A sinistra c'è tutto ciò che vediamo noi: una domanda di una riga. A destra, clic dopo clic, ciò che il modello riceve davvero. 1) Le istruzioni di sistema, scritte da chi offre il servizio: ruolo, tono, regole, perfino la data di oggi (ecco come «sa» che giorno è). 2) Le memorie: il modello non ricorda nulla; è il software che salva qualche nota e la reincolla ogni volta. 3) Gli strumenti: solo una descrizione a parole, qui la ricerca web. 4) La nostra domanda, racchiusa tra segnaposto che indicano chi sta parlando: i simboli esatti cambiano da modello a modello. 5) Il segnaposto aperto dell'assistente: da qui il modello fa l'unica cosa che sa fare, continuare il testo parola per parola. 6) Sorpresa: la prima cosa che scrive non è la risposta, ma una richiesta di ricerca. 7) Il software esegue la ricerca e incolla i risultati in fondo allo stesso testo. 8) Solo ora il modello risponde, basandosi su ciò che ha appena letto (la risposta qui è un esempio, non una fonte). Il messaggio: il modello vede un unico lungo testo, la nostra domanda è una fetta minuscola, e la sua «memoria» è solo testo reincollato. Questo ciclo «scrivi, usa uno strumento, rileggi» ha un nome: è un agente. Ed è la prossima slide.</aside>
+ <aside class="notes">A sinistra c'è tutto ciò che vediamo noi: una domanda di una riga. A destra, clic dopo clic, ciò che il modello riceve davvero. 1) Le istruzioni di sistema, scritte da chi offre il servizio: ruolo, tono, regole, perfino la data di oggi (ecco come «sa» che giorno è). 2) Le memorie: il modello non ricorda nulla; è il software che salva qualche nota e la reincolla ogni volta. 3) Gli strumenti: solo una descrizione a parole, qui la ricerca web. 4) La nostra domanda, racchiusa tra segnaposto che indicano chi sta parlando: i simboli esatti cambiano da modello a modello. 5) Il segnaposto aperto dell'assistente: da qui il modello fa l'unica cosa che sa fare, continuare il testo parola per parola. Sorpresa: la prima cosa che scrive non è la risposta, ma una richiesta di ricerca. 6) Il software esegue la ricerca e incolla i risultati in fondo allo stesso testo; solo ora il modello risponde, basandosi su ciò che ha appena letto (la risposta qui è un esempio, non una fonte). Il messaggio: il modello vede un unico lungo testo, la nostra domanda è una fetta minuscola, e la sua «memoria» è solo testo reincollato. Questo ciclo «scrivi, usa uno strumento, rileggi» ha un nome: è un agente. Ed è la prossima slide.</aside>
 </section>
 
 <!-- ======================= 6 ======================= -->
 <section class="slide" data-title="Dall'LLM all'Agente" data-scene="agent">
  <div class="tilt">
-  <div class="kicker"><b>05</b> Dall'LLM all'Agente — dare «occhi e mani»</div>
+  <div class="kicker"><b>06</b> Dall'LLM all'Agente — dare «occhi e mani»</div>
   <h2 class="z1" style="font-size:52px">Cos'è un Agente? Un LLM dotato di <span class="c-jade">Strumenti</span> <span class="soft">(Tool)</span></h2>
   <p class="lead">Un Agente non è un'IA «più intelligente», ma un LLM a cui abbiamo dato <mark>accesso a strumenti esterni</mark> per agire nel mondo reale.</p>
   <div class="s6 p3">
@@ -695,6 +700,7 @@ aside.notes{display:none}
     <div class="ptag" style="color:var(--jade)">Agente (LLM + Tool)</div>
     <div class="agent p3 step" data-step="1" id="agent">
      <svg class="lines" viewBox="0 0 960 385" aria-hidden="true">
+      <defs><marker id="am" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--jade)"/></marker></defs>
       <path class="flow" d="M196 170H272"/><path class="flow" d="M262 160l12 10-12 10" />
       <path d="M450 170C510 170 500 46 560 46"/>
       <path d="M450 170C510 170 500 138 560 138"/>
@@ -720,13 +726,14 @@ aside.notes{display:none}
 <!-- ======================= 7 ======================= -->
 <section class="slide" data-title="Velocizzare vs. Automatizzare">
  <div class="tilt">
-  <div class="kicker"><b>06</b> Nel Terzo Settore — Velocizzare vs. Automatizzare</div>
+  <div class="kicker"><b>07</b> Nel Terzo Settore — Velocizzare vs. Automatizzare</div>
   <h2 class="z1">Come cambia il lavoro quotidiano nell'accoglienza</h2>
   <div class="spec"><span class="c-blue">Alta variabilità</span><span class="bar"></span><span class="c-jade">Compiti ripetitivi</span></div>
   <div class="s7">
    <div class="col l">
     <div class="col-h"><span class="k"><svg class="ico"><use href="#i-rocket"/></svg></span><h3>Velocizzare<small>Copilota</small></h3></div>
     <div class="col-sub">Alta variabilità, operatore al centro</div>
+    <span class="chip readiness c-blue">Da subito, con un po' di pratica</span>
     <div class="it step" data-step="1"><span class="n">01</span><p>Semplificare testi burocratici e adattarli al profilo del beneficiario.</p></div>
     <div class="it step" data-step="1" style="transition-delay:.15s"><span class="n">02</span><p>Preparare sintesi multilingue di un iter di accoglienza.</p></div>
     <div class="it step" data-step="1" style="transition-delay:.3s"><span class="n">03</span><p>Fare brainstorming o bozze per bandi, relazioni e comunicazioni.</p></div>
@@ -734,6 +741,7 @@ aside.notes{display:none}
    <div class="col r">
     <div class="col-h"><span class="k"><svg class="ico"><use href="#i-gear"/></svg></span><h3>Automatizzare<small>Agenti con Tool</small></h3></div>
     <div class="col-sub">Compiti ripetitivi e strutturati</div>
+    <span class="chip readiness c-jade">Richiede configurazione e tutele</span>
     <div class="it step" data-step="2"><span class="n">01</span><p>Estrarre date, scadenze e dati anagrafici da documenti standard e inserirli in una tabella.</p></div>
     <div class="it step" data-step="2" style="transition-delay:.15s"><span class="n">02</span><p>Smistare richieste ricorrenti consultando le FAQ interne dell'associazione.</p></div>
     <div class="it step" data-step="2" style="transition-delay:.3s"><span class="n">03</span><p>Compilare automaticamente bozze di reportistica periodica dai fogli di lavoro.</p></div>
@@ -746,16 +754,16 @@ aside.notes{display:none}
 <!-- ======================= 8 ======================= -->
 <section class="slide" data-title="Lingue e traduzione">
  <div class="tilt">
-  <div class="kicker"><b>07</b> Un tema cruciale per noi — Lingue e traduzione</div>
+  <div class="kicker"><b>08</b> Un tema cruciale per noi — Lingue e traduzione</div>
   <h2 class="z1">Non tutte le lingue sono uguali per un LLM</h2>
   <p class="lead" style="font-size:27px">Più una lingua è presente nei dati di addestramento, <mark>più il modello è preciso e affidabile</mark>.</p>
   <div class="s5 p3">
    <div class="tiers">
     <div class="sigcap">presenza nei dati: da alta a bassa</div>
     <div class="rot">
-     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, Italiano, Arabo standard</em></h3><p>Gli LLM sono ormai allo stato dell'arte, spesso superiori ai traduttori classici.</p></div></div>
+     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, Italiano, Arabo standard</em></h3><p>Gli LLM sono ormai a livelli altissimi, spesso superiori ai traduttori classici.</p></div></div>
      <div class="tier step" data-step="2"><div class="sig l2"><i></i><i></i><i></i></div><div><h3>Dialetti e parlato informale <em>Darija, tunisino, egiziano, levantino</em></h3><p><strong class="c-blue">Nettamente meglio gli LLM</strong>: capiscono il contesto e il parlato reale dove i traduttori classici falliscono.</p></div></div>
-     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, Dari, Tigrino, Somalo</em></h3><p><strong class="c-red">Attenzione!</strong> Rischio di «allucinazioni fluide»: frasi eleganti ma imprecise o contaminate da lingue vicine. Qui i traduttori dedicati (es. Google Translate) restano spesso una base più prudente.</p></div></div>
+     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, Dari, Tigrino, Somalo</em></h3><p><strong class="c-red">Attenzione!</strong> Rischio di «allucinazioni fluide»: frasi eleganti ma imprecise o contaminate da lingue vicine. Qui i traduttori dedicati (es. Google Translate) restano spesso una base più prudente; su testi legali o sanitari serve il mediatore umano.</p></div></div>
     </div>
    </div>
    <div class="super step z2" data-step="4">
@@ -778,11 +786,11 @@ aside.notes{display:none}
 <section class="slide" data-title="La Regola d'Oro">
  <div class="tilt">
   <div class="s8 p3">
-   <div class="kicker"><b>08</b> La regola d'oro</div>
+   <div class="kicker"><b>09</b> La regola d'oro</div>
    <h2 class="z2">La tecnologia esegue, <span class="c-blue">le persone decidono</span></h2>
    <p class="big z1">Gli agenti gestiscono la complessità meccanica per <mark>restituire tempo alla relazione umana.</mark></p>
    <div class="rules p3">
-    <div class="rule step" data-step="1" style="--c:var(--red)"><div class="k"><svg class="ico"><use href="#i-lock"/></svg></div><h3>Privacy prima di tutto</h3><p>Mai inserire dati sensibili o nomi reali di beneficiari su strumenti pubblici non protetti (anonimizzare o usare ambienti dedicati).</p></div>
+    <div class="rule step" data-step="1" style="--c:var(--red)"><div class="k"><svg class="ico"><use href="#i-lock"/></svg></div><h3>Privacy prima di tutto</h3><p>Mai inserire nomi reali, codici fiscali, dati sanitari o storie riconoscibili su strumenti pubblici non protetti: anonimizzare sempre o usare ambienti dedicati.</p></div>
     <div class="rule step" data-step="1" style="--c:var(--blue);transition-delay:.18s"><div class="k"><svg class="ico"><use href="#i-eye"/></svg></div><h3>Verifica umana sempre</h3><p>L'agente prepara la bozza ed estrae i dati; l'operatore controlla e valida prima di inviare o decidere.</p></div>
     <div class="rule step" data-step="1" style="--c:var(--jade);transition-delay:.36s"><div class="k"><svg class="ico"><use href="#i-people"/></svg></div><h3>La relazione non si automatizza</h3><p>Empatia, ascolto, valutazione di casi vulnerabili e responsabilità etica restano al 100% umani.</p></div>
    </div>
@@ -1078,7 +1086,7 @@ var ctxScene = (function(){
   var CALL = 'ricerca_web("permesso di soggiorno Parma procedura Questura")';
   var ANS = "Secondo le fonti trovate, di solito: kit postale spedito da un ufficio postale abilitato, poi appuntamento in Questura a Parma per le impronte. Verifica sempre sul sito ufficiale.";
   /* illustrative word counts of each part of the text, by step */
-  var WORDS = [14, 1814, 1934, 2184, 2184, 2184, 2192, 3092, 3137];
+  var WORDS = [14, 1814, 1934, 2184, 2184, 2192, 3137];
   try {
     var d = new Date().toLocaleDateString("it-IT", {day:"numeric", month:"long", year:"numeric"});
     root.querySelectorAll(".cx-date").forEach(function(e){ e.textContent = d; });
@@ -1095,20 +1103,19 @@ var ctxScene = (function(){
   function fill(){ callEl.textContent = CALL; ansEl.textContent = ANS; }
   return {
     step: function(st){
-      doc.classList.toggle("tight", st >= 6);
-      doc.classList.toggle("tighter", st >= 7);
-      doc.classList.toggle("tightest", st >= 8);
+      doc.classList.toggle("tight", st >= 5);
+      doc.classList.toggle("tighter", st >= 6);
       countEl.textContent = fmt(WORDS[st] || 14);
       var pct = WORDS[st] ? 14 / WORDS[st] * 100 : 100;
       pctEl.textContent = st ? "= " + (pct < 1 ? pct.toFixed(1) : Math.round(pct)).toString().replace(".", ",") + "% del testo" : "";
       if (st === last) return;
       clear();
       var anim = !reduce && st === last + 1;
-      if (st < 6) callEl.textContent = "";
-      else if (anim && st === 6) type(callEl, CALL, 140, 500);
+      if (st < 5) callEl.textContent = "";
+      else if (anim && st === 5) type(callEl, CALL, 140, 900);
       else callEl.textContent = CALL;
-      if (st < 8) ansEl.textContent = "";
-      else if (anim) type(ansEl, ANS, 70, 700);
+      if (st < 6) ansEl.textContent = "";
+      else if (anim) type(ansEl, ANS, 70, 2300);
       else ansEl.textContent = ANS;
       last = st;
     },
@@ -1120,7 +1127,7 @@ var ctxScene = (function(){
 /* ---------- scene: agent picks tools ---------- */
 var agentScene = (function(){
   var tools = Array.prototype.slice.call(document.querySelectorAll("#agent .tool"));
-  var lines = Array.prototype.slice.call(document.querySelectorAll("#agent .lines path:not(.flow)"));
+  var lines = Array.prototype.slice.call(document.querySelectorAll("#agent .lines > path:not(.flow)"));
   var timer = null, k = 0, pattern = [0, 2, 1, 3, 0, 3];
   function off(){ tools.forEach(function(t){ t.classList.remove("hot"); }); lines.forEach(function(l){ l.classList.remove("hot"); }); }
   function tick(){ off(); var i = pattern[k++ % pattern.length]; tools[i].classList.add("hot"); lines[i].classList.add("hot"); }
