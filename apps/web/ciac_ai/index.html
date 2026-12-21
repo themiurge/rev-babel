@@ -168,7 +168,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .card.warn{border-color:var(--red);box-shadow:8px 8px 0 var(--red)}
 .card.warn h3{color:var(--red-t)}
 
-/* ================= SLIDE 4 ================= */
+/* ================= POST-TRAINING (slide 4) ================= */
 .s4{flex:1;display:grid;grid-template-columns:830px 1fr;gap:20px}
 .s4 .lead{font-size:27px}
 .blk{margin-top:22px}
@@ -208,7 +208,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .slide[data-step="3"] .ring{animation:ringp 2.4s var(--ease) infinite}
 @keyframes ringp{30%{opacity:1;transform:scale(.985)}}
 
-/* ================= SLIDE 5 ================= */
+/* ================= LINGUE (slide 8) ================= */
 .s5{display:grid;grid-template-columns:1000px 1fr;gap:44px;margin-top:26px;flex:1}
 .tiers{perspective:1400px;perspective-origin:30% 0}
 .tiers .rot{transform-style:preserve-3d;transform:rotateX(9deg) rotateY(6deg);transform-origin:0 0;display:flex;flex-direction:column;gap:16px}
@@ -238,7 +238,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .pp p b{color:var(--lime);font-weight:700}
 .pa{height:30px;margin-left:27px;border-left:3px dashed rgba(242,238,229,.5)}
 
-/* ================= SLIDE 6 ================= */
+/* ================= AGENTE (slide 6) ================= */
 .s6{display:grid;grid-template-columns:400px 1fr;gap:40px;margin-top:16px}
 .s6 .lead{font-size:26px}
 .ptag{font-family:var(--mono);font-size:17px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px}
@@ -284,7 +284,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .keynote .ico{font-size:36px}
 .keynote b{font-weight:700}
 
-/* ================= SLIDE 7 ================= */
+/* ================= VELOCIZZARE vs AUTOMATIZZARE (slide 7) ================= */
 .spec{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;margin-top:24px;font-family:var(--mono);font-size:17px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .spec .bar{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--blue) 0 50%,var(--jade) 50% 100%);position:relative}
 .spec .bar::before,.spec .bar::after{content:"";position:absolute;top:50%;width:0;height:0;border:12px solid transparent;margin-top:-12px}
@@ -310,7 +310,7 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .col.l .it .n{color:var(--blue)}.col.r .it .n{color:var(--jade)}
 .it p{font-size:24px;line-height:1.3}
 
-/* ================= SLIDE 8 ================= */
+/* ================= REGOLA D'ORO (slide 9) ================= */
 .s8{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
 .s8 h2{font-size:76px;max-width:none;margin-top:6px}
 .s8 .big{font-family:var(--serif);font-style:italic;font-size:44px;line-height:1.18;max-width:1180px;margin-top:22px;color:var(--ink)}
@@ -325,6 +325,78 @@ mark{background:linear-gradient(transparent 12%,var(--lime) 12%,var(--lime) 92%,
 .rule.step.on{transform:none}
 .qa{margin-top:auto;display:flex;align-items:center;gap:16px;font-family:var(--display);font-weight:700;font-size:34px;font-variation-settings:"opsz" 48}
 .qa .ico{font-size:46px;color:var(--blue)}
+
+/* ================= DENTRO LA RICHIESTA (slide 5) ================= */
+.cx{flex:1;display:grid;grid-template-columns:390px minmax(0,1fr);gap:40px;margin-top:12px;min-height:0}
+.cx-left{display:flex;flex-direction:column;gap:16px}
+.cx .ptag{margin-bottom:0}
+.chatw{background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--ink);padding:0 0 16px;overflow:hidden}
+.chat-bar{display:flex;align-items:center;gap:7px;padding:11px 16px;border-bottom:2px solid var(--line);font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.chat-bar i{width:11px;height:11px;border-radius:50%;background:var(--paper2);border:2px solid var(--ink2)}
+.chat-bar span{margin-left:8px}
+.bub{margin:14px 16px 0;padding:12px 16px;border-radius:18px;font-size:22px;line-height:1.28}
+.bub.u{margin-left:44px;background:var(--ink);color:var(--paper);border-bottom-right-radius:4px;font-weight:600}
+.bub.a{margin-right:40px;background:var(--paper2);border-bottom-left-radius:4px;font-size:18.5px;line-height:1.3}
+.bub.a small{display:block;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red-t);margin-bottom:4px}
+.cx .bub.a.step.on{transition-delay:2.4s}
+.cx .cx-take.step.on{transition-delay:3.4s}
+.reduce .cx .step.on{transition-delay:0s}
+.meter{padding:0 2px}
+.meter .mt{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.meter .mt b{font-size:19px;color:var(--ink);letter-spacing:0;text-transform:none;font-variant-numeric:tabular-nums}
+.mbar{display:flex;height:26px;margin-top:9px;border:2px solid var(--ink);border-radius:8px;background:var(--card);overflow:hidden;box-shadow:4px 4px 0 var(--ink)}
+.mbar i{display:block;height:100%;width:0;background:var(--c);transition:width .9s var(--out)}
+.mbar i.on{width:var(--w)}
+.mbar i+i.on{border-left:2px solid var(--card)}
+.mbar i.q{width:10px;min-width:10px;background:var(--lime);border-left:2px solid var(--ink)!important;border-right:2px solid var(--ink)}
+.mbar i.step{opacity:1;transform:none}
+.meter .mq{margin-top:9px;font-size:18px;color:var(--ink2);display:flex;align-items:center;gap:8px}
+.meter .mq i{width:14px;height:14px;background:var(--lime);border:2px solid var(--ink);flex:none}
+.meter .mq b{color:var(--ink)}
+.cx-take{background:var(--lime);border:2px solid var(--ink);border-radius:16px;padding:12px 16px;font-size:19px;line-height:1.3}
+.cx-take b{font-weight:700}
+.cx-right{perspective:1700px;perspective-origin:0 30%;min-width:0}
+.cx-right .ptag{color:var(--ink2);margin-bottom:10px}
+.cx-doc{position:relative;padding-left:42px;padding-right:10px;display:flex;flex-direction:column;gap:10px;transform-style:preserve-3d;transform:rotateY(4deg);transform-origin:0 50%}
+.reduce .cx-doc{transform:none}
+.cx-doc::before{content:"";position:absolute;left:6px;top:2px;bottom:2px;width:20px;border:3px solid var(--ink);border-right:none;border-radius:12px 0 0 12px;transition:opacity .3s}
+.cx-doc:not(:has(.cb.on))::before{opacity:0}
+.cb.step{opacity:1;transform:none;display:none}
+.cb.step.on{display:grid;animation:cbin .85s var(--out) both}
+@keyframes cbin{from{opacity:0;transform:translate3d(30px,-34px,-280px) rotateX(38deg)}}
+.cb{grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:2px solid var(--ink);border-left:10px solid var(--c);border-radius:14px;padding:9px 16px 9px 12px;box-shadow:6px 6px 0 var(--c)}
+.cb-h{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}
+.cb-n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--c);color:var(--ct,#fff);font-family:var(--display);font-weight:800;font-size:20px}
+.cb-n .ico{font-size:20px}
+.cb-h b{display:block;font-family:var(--display);font-weight:700;font-size:23px;line-height:1.1;margin-top:4px;font-variation-settings:"opsz" 24}
+.cb-h p{font-size:17px;line-height:1.25;color:var(--ink2);margin-top:3px}
+.cb-x{font-family:var(--mono);font-size:15.5px;line-height:1.42;font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0;color:var(--ink);background:var(--paper);border-radius:8px;padding:8px 12px;min-width:0;overflow-wrap:anywhere}
+.cb-x .t{font-family:var(--text);font-size:18.5px;line-height:1.3}
+.cb-x .dim{color:var(--ink2)}
+.tk{display:inline-block;font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0;font-family:var(--mono);font-size:14px;font-weight:700;line-height:1;padding:4px 7px;border-radius:6px;background:var(--ink);color:var(--lime);vertical-align:2px;margin:0 4px 0 0;white-space:nowrap}
+.tk+.t,.t+.tk{margin-left:4px}
+.c-sys{--c:var(--blue)}
+.c-mem{--c:var(--red)}
+.c-tool{--c:var(--jade)}
+.c-conv{--c:var(--lime);--ct:var(--ink)}
+.c-ast{--c:var(--ink)}
+.c-res{--c:var(--jade-d)}
+.c-ans{--c:var(--blue-d)}
+.c-conv .cb-x{background:#F3F9D2}
+.call{color:var(--jade-d);font-weight:700}
+.cx .caret{height:1em}
+.cx-tag{display:flex;align-items:center;gap:8px;margin-top:6px;font-family:var(--text);font-size:17px;font-weight:700;color:var(--jade-d)}
+.cx-tag .ico{font-size:20px}
+.cx-tag.step{transform:translate3d(-14px,0,0)}
+.cx-tag.step.on{transform:none}
+.flag{display:inline-block;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red-t);border:1.5px solid currentColor;border-radius:5px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+/* when the loop starts, older blocks fold to a single line to make room */
+.cx-doc .cb{transition:padding .4s}
+.tight .c-sys .cb-x,.tight .c-mem .cb-x,.tight .c-tool .cb-x,
+.tight .c-sys .cb-h p,.tight .c-mem .cb-h p,.tight .c-tool .cb-h p,
+.tighter .c-conv .cb-h p,.tighter .c-ast .cb-h p,.tighter .c-ast .cx-tag,.tighter .c-ast .caret,.tightest .c-res .cb-h p{display:none}
+.tight .c-sys,.tight .c-mem,.tight .c-tool{padding-top:5px;padding-bottom:5px;grid-template-columns:1fr}
+.tight .c-sys .cb-h b::after,.tight .c-mem .cb-h b::after,.tight .c-tool .cb-h b::after{content:" …";color:var(--ink2);font-weight:500}
 
 /* ---------- chrome: progress, controls, notes ---------- */
 #prog{position:fixed;left:0;top:0;height:6px;width:100%;background:rgba(21,19,15,.08);z-index:10}
@@ -397,7 +469,7 @@ aside.notes{display:none}
 <div class="stage" id="stage">
 
 <!-- ======================= 1 ======================= -->
-<section class="slide" data-title="Copertina">
+<section class="slide" data-title="Copertina" data-scene="constel">
  <div class="tilt">
   <div class="cover p3">
    <div class="p3">
@@ -459,7 +531,7 @@ aside.notes{display:none}
 </section>
 
 <!-- ======================= 3 ======================= -->
-<section class="slide" data-title="Fase 1 — Il Pre-training">
+<section class="slide" data-title="Fase 1 — Il Pre-training" data-scene="nextword">
  <div class="tilt">
   <div class="kicker"><b>02</b> Fase 1 — Il Pre-training · come impara il mondo</div>
   <h2 class="z1" style="font-size:47px;max-width:none">Pre-training: leggere il mondo per prevedere la parola successiva</h2>
@@ -531,42 +603,78 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">Qui si crea il ponte perfetto: «Un LLM da solo sa pensare e scrivere benissimo, ma non ha occhi sul nostro lavoro quotidiano e non ha mani per agire. Come risolviamo questo limite?»</aside>
+ <aside class="notes">Qui si crea il ponte perfetto: «Un LLM da solo sa pensare e scrivere benissimo, ma non ha occhi sul nostro lavoro quotidiano e non ha mani per agire. Come risolviamo questo limite?» Prima di rispondere, apriamo la scatola: guardiamo cosa riceve davvero il modello quando gli scriviamo una domanda.</aside>
 </section>
 
 <!-- ======================= 5 ======================= -->
-<section class="slide" data-title="Lingue e traduzione">
+<section class="slide" data-title="Cosa succede davvero alla tua richiesta" data-scene="ctx">
  <div class="tilt">
-  <div class="kicker"><b>04</b> Un tema cruciale per noi — Lingue e traduzione</div>
-  <h2 class="z1">Non tutte le lingue sono uguali per un LLM</h2>
-  <p class="lead" style="font-size:27px">Più una lingua è presente nei dati di addestramento, <mark>più il modello è preciso e affidabile</mark>.</p>
-  <div class="s5 p3">
-   <div class="tiers">
-    <div class="sigcap">presenza nei dati: da alta a bassa</div>
-    <div class="rot">
-     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, Italiano, Arabo standard</em></h3><p>Gli LLM sono ormai allo stato dell'arte, spesso superiori ai traduttori classici.</p></div></div>
-     <div class="tier step" data-step="2"><div class="sig l2"><i></i><i></i><i></i></div><div><h3>Dialetti e parlato informale <em>Darija, tunisino, egiziano, levantino</em></h3><p><strong class="c-blue">Nettamente meglio gli LLM</strong>: capiscono il contesto e il parlato reale dove i traduttori classici falliscono.</p></div></div>
-     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, Dari, Tigrino, Somalo</em></h3><p><strong class="c-red">Attenzione!</strong> Rischio di «allucinazioni fluide»: frasi eleganti ma imprecise o contaminate da lingue vicine. Qui i traduttori dedicati (es. Google Translate) restano spesso una base più prudente.</p></div></div>
+  <div class="kicker"><b>04</b> Dentro la scatola — cosa riceve davvero il modello</div>
+  <h2 class="z1" style="font-size:46px;max-width:none">Cosa succede davvero alla tua richiesta</h2>
+  <div class="cx p3" id="ctx">
+   <div class="cx-left p3">
+    <div class="ptag" style="color:var(--ink2)"><svg class="ico" style="font-size:22px"><use href="#i-chat"/></svg>Quello che vedi tu</div>
+    <div class="chatw z2">
+     <div class="chat-bar"><i></i><i></i><i></i><span>Assistente IA</span></div>
+     <div class="bub u">Qual è la procedura attuale per la richiesta del permesso di soggiorno a Parma?</div>
+     <div class="bub a step" data-step="8"><small>risposta illustrativa</small>Di solito: kit postale, poi appuntamento in Questura per le impronte. Verifica sul sito ufficiale.</div>
     </div>
+    <div class="meter z1" aria-label="Quanto pesa la tua domanda nel testo che riceve il modello">
+     <div class="mt"><span>Testo al modello</span><b id="cxCount">14 parole</b></div>
+     <div class="mbar">
+      <i class="step" data-step="1" style="--c:var(--blue);--w:57%"></i>
+      <i class="step" data-step="2" style="--c:var(--red);--w:4%"></i>
+      <i class="step" data-step="3" style="--c:var(--jade);--w:8%"></i>
+      <i class="q"></i>
+      <i class="step" data-step="7" style="--c:var(--jade-d);--w:27%"></i>
+      <i class="step" data-step="8" style="--c:var(--blue-d);--w:2%"></i>
+     </div>
+     <div class="mq"><i></i><span>la tua domanda: <b>14 parole</b> <span id="cxPct"></span></span></div>
+    </div>
+    <div class="cx-take step z1" data-step="8"><b>Il modello vede un unico, lungo testo.</b> La tua domanda ne è una piccola parte; il resto lo aggiunge il software. E la sua «memoria» è testo reincollato a ogni messaggio.</div>
    </div>
-   <div class="super step z2" data-step="4">
-    <div class="ptitle"><span style="display:flex;gap:8px;align-items:center"><svg class="ico" style="font-size:20px"><use href="#i-spark"/></svg>Il vero superpotere</span></div>
-    <h3>Mediazione linguistica prima della traduzione</h3>
-    <div class="pipe">
-     <div class="pp"><span class="k"><svg class="ico"><use href="#i-dense"/></svg></span><p>Prendi questa <b>lettera burocratica</b></p></div>
-     <div class="pa"></div>
-     <div class="pp"><span class="k"><svg class="ico"><use href="#i-simple"/></svg></span><p>riscrivila in <b>italiano semplicissimo</b></p></div>
-     <div class="pa"></div>
-     <div class="pp"><span class="k"><svg class="ico"><use href="#i-chat"/></svg></span><p>poi traducila in arabo con <b>tono accogliente</b></p></div>
+   <div class="cx-right p3">
+    <div class="ptag"><svg class="ico" style="font-size:22px"><use href="#i-doc"/></svg>Ciò che il modello riceve davvero: un unico testo</div>
+    <div class="cx-doc">
+     <div class="cb c-sys step" data-step="1">
+      <div class="cb-h"><span class="cb-n">1</span><div><b>Istruzioni di sistema</b><p>Scritte da chi offre il servizio: ruolo, tono, regole, data. Tu non le vedi.</p></div></div>
+      <div class="cb-x">Sei un assistente utile e preciso. Oggi è il <span class="cx-date">giorno corrente</span>. Rispondi nella lingua dell'utente. Se non sei sicuro, dillo. <span class="dim">[… spesso migliaia di parole …]</span></div>
+     </div>
+     <div class="cb c-mem step" data-step="2">
+      <div class="cb-h"><span class="cb-n">2</span><div><b>Info utente e memorie</b><p>Note salvate dal software e reincollate qui: il modello, da solo, non ricorda nulla.</p></div></div>
+      <div class="cb-x">Lavora nell'accoglienza. Preferisce risposte brevi, in italiano semplice. Ultima chat: prepara una guida per i nuovi arrivati. <span class="dim">(esempio inventato)</span></div>
+     </div>
+     <div class="cb c-tool step" data-step="3">
+      <div class="cb-h"><span class="cb-n">3</span><div><b>Strumenti disponibili</b><p>Solo una descrizione: il modello può chiedere di usarli, a eseguirli è il software.</p></div></div>
+      <div class="cb-x"><span class="call">ricerca_web(testo)</span> → cerca su internet e restituisce estratti delle pagine. Usalo per informazioni recenti o locali.</div>
+     </div>
+     <div class="cb c-conv step" data-step="4">
+      <div class="cb-h"><span class="cb-n">4</span><div><b>La conversazione</b><p>La tua domanda, tra segnaposto che dicono chi parla. Ogni modello usa i suoi.</p></div></div>
+      <div class="cb-x"><span class="tk">&lt;|inizio|&gt;utente</span><span class="t">Qual è la procedura attuale per la richiesta del permesso di soggiorno a Parma?</span><span class="tk" style="margin-left:6px">&lt;|fine|&gt;</span></div>
+     </div>
+     <div class="cb c-ast step" data-step="5">
+      <div class="cb-h"><span class="cb-n">5</span><div><b>Tocca al modello</b><p>Da qui continua il testo, una parola alla volta.</p></div></div>
+      <div class="cb-x"><span class="tk">&lt;|inizio|&gt;assistente</span><span class="call" id="cxCall"></span><span class="caret"></span>
+       <div class="cx-tag step" data-step="6"><svg class="ico"><use href="#i-search"/></svg>Non è ancora la risposta: chiede al software di cercare.</div>
+      </div>
+     </div>
+     <div class="cb c-res step" data-step="7">
+      <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-search"/></svg></span><div><b>Risultato della ricerca</b><p>Il software esegue la ricerca e incolla il risultato in fondo allo stesso testo.</p></div></div>
+      <div class="cb-x"><span class="tk">&lt;|risultato|&gt;</span>[1] Questura di Parma, permessi di soggiorno: moduli, kit postale, appuntamento… [2] Portale immigrazione: come compilare il kit… <span class="flag">estratti di esempio</span></div>
+     </div>
+     <div class="cb c-ans step" data-step="8">
+      <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-chat"/></svg></span><div><b>Solo ora, la risposta</b><p>Il modello rilegge tutto, ricerca compresa, e scrive.</p></div></div>
+      <div class="cb-x"><span class="tk">&lt;|inizio|&gt;assistente</span><span class="flag" style="margin:0 0 0 2px">illustrativa</span><br><span class="t" id="cxAns"></span><span class="caret"></span></div>
+     </div>
     </div>
    </div>
   </div>
  </div>
- <aside class="notes">Ricordare anche che sui compiti molto complessi l'inglese resta leggermente avvantaggiato perché gran parte del post-training avviene in inglese. Per documenti legali o sanitari delicati in lingue a basse risorse, il mediatore umano resta insostituibile.</aside>
+ <aside class="notes">A sinistra c'è tutto ciò che vediamo noi: una domanda di una riga. A destra, clic dopo clic, ciò che il modello riceve davvero. 1) Le istruzioni di sistema, scritte da chi offre il servizio: ruolo, tono, regole, perfino la data di oggi (ecco come «sa» che giorno è). 2) Le memorie: il modello non ricorda nulla; è il software che salva qualche nota e la reincolla ogni volta. 3) Gli strumenti: solo una descrizione a parole, qui la ricerca web. 4) La nostra domanda, racchiusa tra segnaposto che indicano chi sta parlando: i simboli esatti cambiano da modello a modello. 5) Il segnaposto aperto dell'assistente: da qui il modello fa l'unica cosa che sa fare, continuare il testo parola per parola. 6) Sorpresa: la prima cosa che scrive non è la risposta, ma una richiesta di ricerca. 7) Il software esegue la ricerca e incolla i risultati in fondo allo stesso testo. 8) Solo ora il modello risponde, basandosi su ciò che ha appena letto (la risposta qui è un esempio, non una fonte). Il messaggio: il modello vede un unico lungo testo, la nostra domanda è una fetta minuscola, e la sua «memoria» è solo testo reincollato. Questo ciclo «scrivi, usa uno strumento, rileggi» ha un nome: è un agente. Ed è la prossima slide.</aside>
 </section>
 
 <!-- ======================= 6 ======================= -->
-<section class="slide" data-title="Dall'LLM all'Agente">
+<section class="slide" data-title="Dall'LLM all'Agente" data-scene="agent">
  <div class="tilt">
   <div class="kicker"><b>05</b> Dall'LLM all'Agente — dare «occhi e mani»</div>
   <h2 class="z1" style="font-size:52px">Cos'è un Agente? Un LLM dotato di <span class="c-jade">Strumenti</span> <span class="soft">(Tool)</span></h2>
@@ -606,7 +714,7 @@ aside.notes{display:none}
   </div>
   <div class="keynote step z1" data-step="2"><svg class="ico"><use href="#i-spark"/></svg><p><b>È l'agente stesso a decidere quali strumenti usare</b> per completare il compito, e quando ha raccolto abbastanza informazioni per risponderti.</p></div>
  </div>
- <aside class="notes">Non serve entrare nel dettaglio tecnico del «loop». Il concetto chiave per chi lavora è la cassetta degli attrezzi: prima l'IA poteva solo parlare del lavoro, ora può interagire con gli strumenti del lavoro.</aside>
+ <aside class="notes">Il «loop» l'abbiamo appena visto con un solo strumento, la ricerca web: qui allarghiamo lo sguardo a tutta la cassetta degli attrezzi. Il concetto chiave per chi lavora: prima l'IA poteva solo parlare del lavoro, ora può interagire con gli strumenti del lavoro. Ogni strumento, ricordiamolo, è solo una descrizione in più nel testo che il modello riceve; a eseguirlo è il software intorno. Ponte: vediamo cosa cambia, in concreto, nel lavoro di accoglienza.</aside>
 </section>
 
 <!-- ======================= 7 ======================= -->
@@ -632,14 +740,45 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">Chiedere eventualmente al pubblico: «Qual è oggi il compito più ripetitivo che vi ruba tempo alla relazione con le persone?»</aside>
+ <aside class="notes">Chiedere eventualmente al pubblico: «Qual è oggi il compito più ripetitivo che vi ruba tempo alla relazione con le persone?» Ponte: molti esempi da copilota sono linguistici (semplificare, sintetizzare, tradurre), ed è proprio sulle lingue che serve un'attenzione particolare.</aside>
 </section>
 
 <!-- ======================= 8 ======================= -->
+<section class="slide" data-title="Lingue e traduzione">
+ <div class="tilt">
+  <div class="kicker"><b>07</b> Un tema cruciale per noi — Lingue e traduzione</div>
+  <h2 class="z1">Non tutte le lingue sono uguali per un LLM</h2>
+  <p class="lead" style="font-size:27px">Più una lingua è presente nei dati di addestramento, <mark>più il modello è preciso e affidabile</mark>.</p>
+  <div class="s5 p3">
+   <div class="tiers">
+    <div class="sigcap">presenza nei dati: da alta a bassa</div>
+    <div class="rot">
+     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, Italiano, Arabo standard</em></h3><p>Gli LLM sono ormai allo stato dell'arte, spesso superiori ai traduttori classici.</p></div></div>
+     <div class="tier step" data-step="2"><div class="sig l2"><i></i><i></i><i></i></div><div><h3>Dialetti e parlato informale <em>Darija, tunisino, egiziano, levantino</em></h3><p><strong class="c-blue">Nettamente meglio gli LLM</strong>: capiscono il contesto e il parlato reale dove i traduttori classici falliscono.</p></div></div>
+     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, Dari, Tigrino, Somalo</em></h3><p><strong class="c-red">Attenzione!</strong> Rischio di «allucinazioni fluide»: frasi eleganti ma imprecise o contaminate da lingue vicine. Qui i traduttori dedicati (es. Google Translate) restano spesso una base più prudente.</p></div></div>
+    </div>
+   </div>
+   <div class="super step z2" data-step="4">
+    <div class="ptitle"><span style="display:flex;gap:8px;align-items:center"><svg class="ico" style="font-size:20px"><use href="#i-spark"/></svg>Il vero superpotere</span></div>
+    <h3>Mediazione linguistica prima della traduzione</h3>
+    <div class="pipe">
+     <div class="pp"><span class="k"><svg class="ico"><use href="#i-dense"/></svg></span><p>Prendi questa <b>lettera burocratica</b></p></div>
+     <div class="pa"></div>
+     <div class="pp"><span class="k"><svg class="ico"><use href="#i-simple"/></svg></span><p>riscrivila in <b>italiano semplicissimo</b></p></div>
+     <div class="pa"></div>
+     <div class="pp"><span class="k"><svg class="ico"><use href="#i-chat"/></svg></span><p>poi traducila in arabo con <b>tono accogliente</b></p></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <aside class="notes">Richiamare il pre-training: il modello è bravo dove ha letto tanto, e per molte lingue ha letto pochissimo. Ricordare anche che sui compiti molto complessi l'inglese resta leggermente avvantaggiato perché gran parte del post-training avviene in inglese. Per documenti legali o sanitari delicati in lingue a basse risorse, il mediatore umano resta insostituibile. È un primo esempio della regola che chiude l'incontro: lo strumento aiuta, la persona decide.</aside>
+</section>
+
+<!-- ======================= 9 ======================= -->
 <section class="slide" data-title="La Regola d'Oro">
  <div class="tilt">
   <div class="s8 p3">
-   <div class="kicker"><b>07</b> La regola d'oro</div>
+   <div class="kicker"><b>08</b> La regola d'oro</div>
    <h2 class="z2">La tecnologia esegue, <span class="c-blue">le persone decidono</span></h2>
    <p class="big z1">Gli agenti gestiscono la complessità meccanica per <mark>restituire tempo alla relazione umana.</mark></p>
    <div class="rules p3">
@@ -659,7 +798,7 @@ aside.notes{display:none}
 <div id="ctl">
  <button id="bNotes" class="sq" title="Note del relatore (N)" aria-label="Note del relatore"><svg class="ico"><use href="#i-notes"/></svg></button>
  <button id="bFull" class="sq" title="Schermo intero (F)" aria-label="Schermo intero"><svg class="ico"><use href="#i-full"/></svg></button>
- <span id="count"><b>1</b> / 8</span>
+ <span id="count"><b>1</b> / 9</span>
  <button id="bPrev" aria-label="Indietro"><svg class="ico"><use href="#i-l"/></svg><span class="lbl">Indietro</span></button>
  <button id="bNext" aria-label="Avanti"><span class="lbl">Avanti</span><svg class="ico"><use href="#i-r"/></svg></button>
 </div>
@@ -809,7 +948,7 @@ if (!reduce && finePointer) {
   document.addEventListener("mouseleave", function(){ tgt.x = 0; tgt.y = 0; });
 }
 
-/* ---------- scene: constellation (slide 1) ---------- */
+/* ---------- scene: constellation (cover, always first) ---------- */
 var constel = (function(){
   var cv = document.getElementById("constel"), ctx = cv.getContext("2d");
   var W = 700, H = 700, R = 255, F = 900, dpr = 1;
@@ -877,7 +1016,7 @@ var constel = (function(){
   return { enter: function(){ size(); }, frame: draw, resize: size, live: true };
 })();
 
-/* ---------- scene: next-word prediction (slide 3) ---------- */
+/* ---------- scene: next-word prediction ---------- */
 var nextword = (function(){
   var seq = [
     {ctx:"Il permesso di soggiorno", c:[["va",48],["è",27],["scade",15]]},
@@ -931,7 +1070,54 @@ var nextword = (function(){
   };
 })();
 
-/* ---------- scene: agent picks tools (slide 6) ---------- */
+/* ---------- scene: what the model really receives ---------- */
+var ctxScene = (function(){
+  var root = document.getElementById("ctx"), doc = root.querySelector(".cx-doc");
+  var callEl = document.getElementById("cxCall"), ansEl = document.getElementById("cxAns");
+  var countEl = document.getElementById("cxCount"), pctEl = document.getElementById("cxPct");
+  var CALL = 'ricerca_web("permesso di soggiorno Parma procedura Questura")';
+  var ANS = "Secondo le fonti trovate, di solito: kit postale spedito da un ufficio postale abilitato, poi appuntamento in Questura a Parma per le impronte. Verifica sempre sul sito ufficiale.";
+  /* illustrative word counts of each part of the text, by step */
+  var WORDS = [14, 1814, 1934, 2184, 2184, 2184, 2192, 3092, 3137];
+  try {
+    var d = new Date().toLocaleDateString("it-IT", {day:"numeric", month:"long", year:"numeric"});
+    root.querySelectorAll(".cx-date").forEach(function(e){ e.textContent = d; });
+  } catch (e) {}
+  var timers = [], last = -1;
+  function clear(){ timers.forEach(clearTimeout); timers = []; }
+  function type(el, text, ms, delay){
+    var parts = text.match(/\S+\s*/g) || [], i = 0;
+    el.textContent = "";
+    function tick(){ el.textContent += parts[i++]; if (i < parts.length) timers.push(setTimeout(tick, ms)); }
+    timers.push(setTimeout(tick, delay || 0));
+  }
+  function fmt(n){ if (n < 100) return n + " parole"; var r = String(Math.round(n/100)*100); return "≈ " + r.replace(/\B(?=(\d{3})+$)/g, ".") + " parole"; }
+  function fill(){ callEl.textContent = CALL; ansEl.textContent = ANS; }
+  return {
+    step: function(st){
+      doc.classList.toggle("tight", st >= 6);
+      doc.classList.toggle("tighter", st >= 7);
+      doc.classList.toggle("tightest", st >= 8);
+      countEl.textContent = fmt(WORDS[st] || 14);
+      var pct = WORDS[st] ? 14 / WORDS[st] * 100 : 100;
+      pctEl.textContent = st ? "= " + (pct < 1 ? pct.toFixed(1) : Math.round(pct)).toString().replace(".", ",") + "% del testo" : "";
+      if (st === last) return;
+      clear();
+      var anim = !reduce && st === last + 1;
+      if (st < 6) callEl.textContent = "";
+      else if (anim && st === 6) type(callEl, CALL, 140, 500);
+      else callEl.textContent = CALL;
+      if (st < 8) ansEl.textContent = "";
+      else if (anim) type(ansEl, ANS, 70, 700);
+      else ansEl.textContent = ANS;
+      last = st;
+    },
+    enter: function(){},
+    leave: function(){ if (last !== -1) { clear(); fill(); last = -1; } }
+  };
+})();
+
+/* ---------- scene: agent picks tools ---------- */
 var agentScene = (function(){
   var tools = Array.prototype.slice.call(document.querySelectorAll("#agent .tool"));
   var lines = Array.prototype.slice.call(document.querySelectorAll("#agent .lines path:not(.flow)"));
@@ -948,7 +1134,9 @@ var agentScene = (function(){
   };
 })();
 
-var scenes = [constel, null, nextword, null, null, agentScene, null, null];
+/* scenes are bound by the slide's data-scene attribute, not by position */
+var sceneById = {constel: constel, nextword: nextword, ctx: ctxScene, agent: agentScene};
+var scenes = slides.map(function(s){ return sceneById[s.getAttribute("data-scene")] || null; });
 
 /* ---------- main loop: tilt + live canvas only on the visible slide ---------- */
 var tilts = slides.map(function(s){ return s.querySelector(".tilt"); });
@@ -959,7 +1147,7 @@ function loop(t){
     tl.style.setProperty("--ry", (cur.x * 2.6).toFixed(3) + "deg");
     tl.style.setProperty("--rx", (-cur.y * 2.0).toFixed(3) + "deg");
   }
-  if (idx === 0 && !document.hidden) constel.frame(t);
+  if (scenes[idx] === constel && !document.hidden) constel.frame(t);
   if (!reduce) requestAnimationFrame(loop);
 }
 window.addEventListener("resize", function(){ constel.resize(); if (reduce) constel.frame(0); });
