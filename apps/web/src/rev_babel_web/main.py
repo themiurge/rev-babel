@@ -384,8 +384,8 @@ app.add_middleware(
 app.mount("/static", StaticFiles(directory=os.path.join(_WEB_ROOT, "static")), name="static")
 
 
-# /ciac-ai, /ciac-ai-2: standalone single-file HTML presentations, served as
-# plain static files from apps/web/ciac_ai*/ (index.html at /ciac-ai*/).
+# /ciac-ai*, /satc-ai*: standalone single-file HTML presentations, served as
+# plain static files from apps/web/<folder>/ (index.html at /<slug>/).
 def _mount_presentation(path: str, folder: str) -> None:
     # Relative redirect: behind the tunnel the app sees plain http, so the
     # mount's own absolute redirect would point at http://. It must be
@@ -397,15 +397,15 @@ def _mount_presentation(path: str, folder: str) -> None:
     )
     app.mount(
         path,
-        StaticFiles(
-            directory=os.path.join(_WEB_ROOT, folder), html=True, check_dir=False
-        ),
+        StaticFiles(directory=os.path.join(_WEB_ROOT, folder), html=True, check_dir=False),
         name=folder,
     )
 
 
 _mount_presentation("/ciac-ai", "ciac_ai")
 _mount_presentation("/ciac-ai-2", "ciac_ai_2")
+_mount_presentation("/satc-ai", "satc_ai")
+_mount_presentation("/satc-ai-2", "satc_ai_2")
 templates = Jinja2Templates(directory=os.path.join(_WEB_ROOT, "templates"))
 # Busts the browser's cache for /static/style.css on every restart, so a CSS
 # edit during a live session doesn't get served stale from cache.
