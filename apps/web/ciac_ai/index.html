@@ -479,7 +479,7 @@ aside.notes{display:none}
    <div class="p3">
     <div class="badge z1"><i></i>Formazione per il Terzo Settore · CIAC</div>
     <h1 class="z2"><span>Capire gli <span class="c-blue" style="display:inline">LLM</span></span><span class="w2">e gli <span class="c-jade" style="display:inline">Agenti</span></span></h1>
-    <p class="sub z1">Come funziona <em>davvero</em> l'IA generativa (gli LLM) e come può aiutare nel lavoro di accoglienza</p>
+    <p class="sub z1">Come funzionano <em>davvero</em> gli LLM (l'IA generativa) e dove servono nel lavoro di accoglienza</p>
     <div class="hint"><span class="kbd">→</span> avanti <span class="kbd">F</span> schermo intero <span class="kbd">N</span> note</div>
    </div>
    <div class="cover-vis z1">
@@ -488,14 +488,14 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">Introdurre l'obiettivo dell'incontro: non è una lezione di informatica, ma una mappa pratica per usare bene questi strumenti senza subirli.</aside>
+ <aside class="notes">Questa non è una lezione di informatica, e non vi chiederò di ricordare sigle. L'obiettivo è uno solo: darvi una mappa pratica per usare questi strumenti con cognizione di causa, senza subirli. Vedremo cos'è un LLM — cioè un modello linguistico, il motore dietro strumenti come ChatGPT o Claude — e cosa succede quando gli si danno degli attrezzi per lavorare.</aside>
 </section>
 
 <!-- ======================= 2 ======================= -->
-<section class="slide" data-title="Perché capire «come è fatto» cambia tutto">
+<section class="slide" data-title="Perché serve sapere come funziona">
  <div class="tilt">
-  <div class="kicker"><b>02</b> Perché capire «come è fatto» cambia tutto</div>
-  <h2 class="z1">Un unicum tecnologico</h2>
+  <div class="kicker"><b>02</b> Perché serve sapere come funziona</div>
+  <h2 class="z1">Un caso a parte</h2>
   <p class="s2-msg z1">Con un'auto o un foglio di calcolo non serve sapere come funziona il motore. <mark>Con gli LLM sì.</mark></p>
   <div class="s2-cols p3">
    <div class="card step z2" data-step="1">
@@ -511,7 +511,7 @@ aside.notes{display:none}
    </div>
    <div class="card step z2" data-step="2">
     <div class="row"><h3>LLM <span style="font-weight:500;font-size:20px;color:var(--ink2)">(IA generativa)</span></h3><span class="chip c-blue">Probabilistici</span></div>
-    <p>Eccellono in compiti difficilissimi (tradurre sfumature, sintetizzare leggi) e inciampano su banalità.</p>
+    <p>Riescono benissimo in compiti difficili (tradurre sfumature, sintetizzare una legge) e poi inciampano su una banalità.</p>
     <svg class="chart" viewBox="0 0 600 170" aria-hidden="true">
      <path class="ax" d="M36 12V148H588"/>
      <text x="0" y="0" transform="translate(22 148) rotate(-90)">affidabilità</text>
@@ -523,23 +523,23 @@ aside.notes{display:none}
    </div>
   </div>
   <div class="take step z1" data-step="3">
-   <p>Senza capire come sono stati addestrati, si fanno <strong>due errori opposti</strong>:</p>
+   <p>Senza capire come funzionano, si cade in <strong>due errori opposti</strong>:</p>
    <div class="err">
     <div class="e b">Fidarsi troppo<small>trattarli come persone</small></div>
     <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M6 12h48M12 5l-7 7 7 7M48 5l7 7-7 7" stroke="var(--lime)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="e">Scartarli<small>alla prima allucinazione</small></div>
+    <div class="e">Scartarli<small>alla prima cantonata</small></div>
    </div>
   </div>
  </div>
- <aside class="notes">Spiegare che conoscere le due fasi di addestramento (Pre-training e Post-training) serve proprio a prevedere dove il modello sarà geniale e dove potrà sbagliare.</aside>
+ <aside class="notes">Quando guidate un'auto non vi interessa sapere come lavora un pistone: girate la chiave e parte. Con un foglio di calcolo uguale: una somma è sempre quella. Con gli LLM no. Sono sistemi probabilistici: traducono benissimo una circolare complessa e un minuto dopo sbagliano un conto elementare. Se non sapete perché succede, finite per fare uno di due errori: fidarvi come di un collega infallibile, oppure chiudere tutto alla prima risposta assurda. Vediamo come sono stati addestrati: ci sono due fasi, e bastano quelle per capire dove funzionano bene e dove no.</aside>
 </section>
 
 <!-- ======================= 3 ======================= -->
 <section class="slide" data-title="Fase 1 — Il Pre-training" data-scene="nextword">
  <div class="tilt">
-  <div class="kicker"><b>03</b> Fase 1 — Il Pre-training · come impara il mondo</div>
-  <h2 class="z1" style="font-size:47px;max-width:none">Pre-training: leggere il mondo per prevedere la parola successiva</h2>
-  <p class="lead" style="font-size:26px;margin-top:10px">Un LLM <strong>non è un database di fatti veri</strong>, ma un <mark>motore di previsione statistica del linguaggio</mark>.</p>
+  <div class="kicker"><b>03</b> Fase 1 — Il Pre-training · come impara il linguaggio</div>
+  <h2 class="z1" style="font-size:47px;max-width:none">Pre-training: prevedere la parola successiva</h2>
+  <p class="lead" style="font-size:26px;margin-top:10px">Un LLM <strong>non è un archivio di fatti</strong>: è un <mark>motore statistico che prevede parole</mark>.</p>
   <div class="s3-mid p3">
    <div class="panel z2" id="nw">
     <div class="ptitle"><span>Previsione della parola successiva</span></div>
@@ -550,26 +550,26 @@ aside.notes{display:none}
    <div class="panel z1" id="corp">
     <div class="ptitle"><span>Di cosa sono fatti i testi di addestramento</span><span>quota stimata</span></div>
     <div style="margin-top:8px">
-     <div class="corp-row"><div><b>Web curato e iper-filtrato</b><span>solo la parte informativa, senza spam né duplicati</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:50"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:50;--b:65"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~50–65%</span></div></div>
+     <div class="corp-row"><div><b>Pagine web selezionate</b><span>testi informativi, ripuliti da spam e doppioni</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:50"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:50;--b:65"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~50–65%</span></div></div>
      <div class="corp-row"><div><b>Codice e testi tecnici</b><span>allena logica e ragionamento strutturato</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:15;--c:var(--blue-d);--ct:#3A47A8;--cr:#0B145F"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:15;--b:25"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~15–25%</span></div></div>
-     <div class="corp-row"><div><b>Dati sintetici e riscritti</b><span>testi riorganizzati in stile «libro di testo»</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#5866E0;--ct:#8A94EA;--cr:#3644C9"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:25"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–25%</span></div></div>
-     <div class="corp-row"><div><b>Scienza, PDF, libri, trascrizioni</b><span>manuali, atti, articoli e parlato naturale</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#2A2A33;--ct:#55555F;--cr:#111116"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:20"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–20%</span></div></div>
+     <div class="corp-row"><div><b>Testi sintetici e riscritti</b><span>materiale riformulato come un manuale</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#5866E0;--ct:#8A94EA;--cr:#3644C9"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:25"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–25%</span></div></div>
+     <div class="corp-row"><div><b>Libri, scienza, documenti</b><span>articoli, manuali, atti e trascrizioni</span></div><div class="corp-bar"><div class="c3"><div class="rot"><div class="cub solid" style="--a:10;--c:#2A2A33;--ct:#55555F;--cr:#111116"><i class="f"></i><i class="t"></i><i class="r"></i></div><div class="cub range" style="--a:10;--b:20"><i class="f"></i><i class="t"></i><i class="r"></i></div></div></div><span class="v">~10–20%</span></div></div>
     </div>
-    <div class="nw-foot" style="margin-top:10px">Stime indicative. Testi in gran parte in inglese: ci tornerà utile sulle lingue.</div>
+    <div class="nw-foot" style="margin-top:10px">Stime indicative. La gran parte è in inglese: tenetevelo a mente per quando parleremo di lingue.</div>
    </div>
   </div>
   <div class="s3-cards p3">
    <div class="card good step z2" data-step="1">
-    <h3><svg class="ico"><use href="#i-check"/></svg>Cosa sa fare benissimo</h3>
-    <p>Riconoscere schemi, sintetizzare, adattare il registro linguistico, collegare concetti.</p>
+    <h3><svg class="ico"><use href="#i-check"/></svg>Dove va forte</h3>
+    <p>Riconoscere schemi, riassumere, cambiare registro linguistico, collegare concetti.</p>
    </div>
    <div class="card warn step z2" data-step="2">
-    <h3><svg class="ico"><use href="#i-warn"/></svg>Perché «allucina»</h3>
-    <p>Non verifica se una cosa è vera, ma se <em class="s">suona plausibile</em>. Se gli chiedi una norma locale aggiornata o una procedura interna di CIAC che non conosce, tenderà a inventarla in modo convincente.</p>
+    <h3><svg class="ico"><use href="#i-warn"/></svg>Perché inventa (le «allucinazioni»)</h3>
+    <p>Non controlla se una frase è vera: controlla se <em class="s">suona bene</em>. Se gli chiedete una norma locale appena cambiata o una procedura interna di CIAC, piuttosto che stare zitto la inventa. E la scrive benissimo.</p>
    </div>
   </div>
  </div>
- <aside class="notes">Sottolineare l'implicazione pratica: non usarlo come enciclopedia su dati critici, ma come motore di elaborazione su testi e documenti che gli forniamo noi.</aside>
+ <aside class="notes">Il punto da portarsi a casa è questo: un LLM non è un'enciclopedia. Non sa che una cosa è vera; sa quali parole tendono a stare vicino a quali altre. Conseguenze pratiche: non usatelo per verificare un dato critico o una legge appena uscita. Usatelo invece per lavorare sui testi che gli date voi: riassumere, riscrivere, confrontare. Lì è nel suo terreno.</aside>
 </section>
 
 <!-- ======================= 4 ======================= -->
@@ -577,17 +577,17 @@ aside.notes{display:none}
  <div class="tilt">
   <div class="s4 p3">
    <div class="p3">
-    <div class="kicker"><b>04</b> Fase 2 — Il Post-training · da biblioteca ad assistente</div>
+    <div class="kicker" style="white-space:nowrap"><b>04</b> Fase 2 — Il Post-training · da motore statistico ad assistente</div>
     <h2 class="z1" style="font-size:52px">Post-training: imparare a conversare e seguire istruzioni</h2>
-    <p class="lead">È questa fase che lo trasforma in un assistente <strong>utile</strong>, ma restano <mark>due limiti decisivi</mark>: uno nasce qui, l'altro è nella sua natura.</p>
+    <p class="lead">È qui che diventa un assistente <strong>usabile</strong>. Restano però <mark>due limiti seri</mark>: uno nasce proprio in questa fase, l'altro ce l'ha dall'inizio.</p>
     <div class="blk pos step z1" data-step="1">
      <h4><svg class="ico"><use href="#i-check"/></svg>Il lato positivo</h4>
-     <p>Addestrato con feedback umano a dialogare, seguire regole complesse, assumere ruoli e restare sicuro — tutto parlando in linguaggio naturale.</p>
+     <p>Con il contributo di valutatori umani impara a conversare, seguire istruzioni articolate e tenersi dentro certi limiti. Il tutto parlando in italiano normale, senza comandi speciali.</p>
     </div>
     <div class="blk neg">
-     <h4 class="step" data-step="2"><svg class="ico"><use href="#i-warn"/></svg>Il rovescio della medaglia (da conoscere)</h4>
-     <div class="flaw step z1" data-step="2"><span class="n">1</span><p><b>Compiacenza.</b> È addestrato a farti contento. Se lo spingi verso un'ipotesi sbagliata, spesso ti darà ragione pur di non contraddirti.</p></div>
-     <div class="flaw step z1" data-step="3"><span class="n">2</span><p><b>Isolamento («cervello in una scatola»).</b> È congelato alla sua data di addestramento. Non vede le vostre email, non legge i vostri PDF locali, non conosce i vostri gestionali.</p></div>
+     <h4 class="step" data-step="2"><svg class="ico"><use href="#i-warn"/></svg>I due limiti da tenere presenti</h4>
+     <div class="flaw step z1" data-step="2"><span class="n">1</span><p><b>Compiacenza.</b> È addestrato per risultare gradevole. Se gli suggerite un'ipotesi sbagliata, spesso vi darà ragione pur di non contraddirvi.</p></div>
+     <div class="flaw step z1" data-step="3"><span class="n">2</span><p><b>Isolamento.</b> È fermo alla data di addestramento, chiuso nella sua scatola. Non vede le vostre email, non legge i documenti sul computer, non conosce i vostri gestionali.</p></div>
     </div>
    </div>
    <div class="glass z2" aria-label="Un cervello brillante chiuso in una scatola di vetro, separato da file, calendari e documenti">
@@ -608,23 +608,23 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">Qui si crea il ponte perfetto: «Un LLM da solo sa pensare e scrivere benissimo, ma non ha occhi sul nostro lavoro quotidiano e non ha mani per agire. Come risolviamo questo limite?» Prima di rispondere, apriamo la scatola: guardiamo cosa riceve davvero il modello quando gli scriviamo una domanda.</aside>
+ <aside class="notes">Con il post-training il modello smette di completare frasi a ruota libera e diventa un assistente con cui si può ragionare. Ma occhio ai due limiti. Il primo è la compiacenza: se gli chiedete «vero che questa norma dice così?», tenderà a darvi ragione anche quando non è vero. Molto meglio fare domande aperte. Il secondo è l'isolamento: sa scrivere bene, ma è chiuso in una scatola e non ha accesso al vostro lavoro quotidiano. Prima di vedere come si apre questa scatola, guardiamo cosa ci entra davvero quando scriviamo una domanda in chat.</aside>
 </section>
 
 <!-- ======================= 5 ======================= -->
-<section class="slide" data-title="Cosa succede davvero alla tua richiesta" data-scene="ctx">
+<section class="slide" data-title="Cosa succede davvero a una domanda" data-scene="ctx">
  <div class="tilt">
   <div class="kicker"><b>05</b> Dentro la scatola — cosa riceve davvero il modello</div>
-  <h2 class="z1" style="font-size:46px;max-width:none">Cosa succede davvero alla tua richiesta</h2>
+  <h2 class="z1" style="font-size:46px;max-width:none">Cosa succede davvero a una domanda</h2>
   <div class="cx p3" id="ctx">
    <div class="cx-left p3">
-    <div class="ptag" style="color:var(--ink2)"><svg class="ico" style="font-size:22px"><use href="#i-chat"/></svg>Quello che vedi tu</div>
+    <div class="ptag" style="color:var(--ink2)"><svg class="ico" style="font-size:22px"><use href="#i-chat"/></svg>Quello che vedete voi</div>
     <div class="chatw z2">
      <div class="chat-bar"><i></i><i></i><i></i><span>Assistente IA</span></div>
      <div class="bub u">Qual è la procedura attuale per la richiesta del permesso di soggiorno a Parma?</div>
-     <div class="bub a step" data-step="6"><small>risposta illustrativa</small>Di solito: kit postale, poi appuntamento in Questura per le impronte. Verifica sul sito ufficiale.</div>
+     <div class="bub a step" data-step="6"><small>risposta illustrativa</small>Di solito: kit postale, poi appuntamento in Questura per le impronte. Controlla sempre sul sito ufficiale.</div>
     </div>
-    <div class="meter z1" aria-label="Quanto pesa la tua domanda nel testo che riceve il modello">
+    <div class="meter z1" aria-label="Quanto pesa la domanda nel testo che riceve il modello">
      <div class="mt"><span>Testo al modello</span><b id="cxCount">14 parole</b></div>
      <div class="mbar">
       <i class="step" data-step="1" style="--c:var(--blue);--w:57%"></i>
@@ -634,15 +634,15 @@ aside.notes{display:none}
       <i class="step" data-step="6" style="--c:var(--jade-d);--w:27%"></i>
       <i class="step" data-step="6" style="--c:var(--blue-d);--w:2%;transition-delay:1.4s"></i>
      </div>
-     <div class="mq"><i></i><span>la tua domanda: <b>14 parole</b> <span id="cxPct"></span></span></div>
+     <div class="mq"><i></i><span>la domanda: <b>14 parole</b> <span id="cxPct"></span></span></div>
     </div>
-    <div class="cx-take step z1" data-step="6"><b>Il modello vede un unico, lungo testo.</b> La tua domanda ne è una piccola parte; il resto lo aggiunge il software. E la sua «memoria» è testo reincollato a ogni messaggio.</div>
+    <div class="cx-take step z1" data-step="6"><b>Il modello riceve un unico testo lunghissimo.</b> La domanda ne è una fettina; tutto il resto lo aggiunge il software. Anche la «memoria» è testo reincollato ogni volta.</div>
    </div>
    <div class="cx-right p3">
-    <div class="ptag"><svg class="ico" style="font-size:22px"><use href="#i-doc"/></svg>Ciò che il modello riceve davvero: un unico testo</div>
+    <div class="ptag"><svg class="ico" style="font-size:22px"><use href="#i-doc"/></svg>Quello che arriva davvero al modello: un unico testo</div>
     <div class="cx-doc">
      <div class="cb c-sys step" data-step="1">
-      <div class="cb-h"><span class="cb-n">1</span><div><b>Istruzioni di sistema</b><p>Scritte da chi offre il servizio: ruolo, tono, regole, data. Tu non le vedi.</p></div></div>
+      <div class="cb-h"><span class="cb-n">1</span><div><b>Istruzioni di sistema</b><p>Scritte da chi offre il servizio: ruolo, tono, regole, data. Voi non le vedete.</p></div></div>
       <div class="cb-x">Sei un assistente utile e preciso. Oggi è il <span class="cx-date">giorno corrente</span>. Rispondi nella lingua dell'utente. Se non sei sicuro, dillo. <span class="dim">[… spesso migliaia di parole …]</span></div>
      </div>
      <div class="cb c-mem step" data-step="2">
@@ -650,21 +650,21 @@ aside.notes{display:none}
       <div class="cb-x">Lavora nell'accoglienza. Preferisce risposte brevi, in italiano semplice. Ultima chat: prepara una guida per i nuovi arrivati. <span class="dim">(esempio inventato)</span></div>
      </div>
      <div class="cb c-tool step" data-step="3">
-      <div class="cb-h"><span class="cb-n">3</span><div><b>Strumenti disponibili</b><p>Solo una descrizione: il modello può chiedere di usarli, a eseguirli è il software.</p></div></div>
+      <div class="cb-h"><span class="cb-n">3</span><div><b>Strumenti disponibili</b><p>Solo un elenco descritto a parole: il modello può chiedere di usarli, a eseguirli è il software.</p></div></div>
       <div class="cb-x"><span class="call">ricerca_web(testo)</span> → cerca su internet e restituisce estratti delle pagine. Usalo per informazioni recenti o locali.</div>
      </div>
      <div class="cb c-conv step" data-step="4">
-      <div class="cb-h"><span class="cb-n">4</span><div><b>La conversazione</b><p>La tua domanda, tra segnaposto che dicono chi parla. Ogni modello usa i suoi.</p></div></div>
+      <div class="cb-h"><span class="cb-n">4</span><div><b>La conversazione</b><p>La domanda, chiusa tra segnaposto che indicano chi parla. Ogni modello usa i suoi.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|inizio|&gt;utente</span><span class="t">Qual è la procedura attuale per la richiesta del permesso di soggiorno a Parma?</span><span class="tk" style="margin-left:6px">&lt;|fine|&gt;</span></div>
      </div>
      <div class="cb c-ast step" data-step="5">
       <div class="cb-h"><span class="cb-n">5</span><div><b>Tocca al modello</b><p>Da qui continua il testo, una parola alla volta.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|inizio|&gt;assistente</span><span class="call" id="cxCall"></span><span class="caret"></span>
-       <div class="cx-tag step" data-step="5"><svg class="ico"><use href="#i-search"/></svg>Non è ancora la risposta: chiede al software di cercare.</div>
+       <div class="cx-tag step" data-step="5"><svg class="ico"><use href="#i-search"/></svg>Non è ancora la risposta: sta chiedendo al software di cercare.</div>
       </div>
      </div>
      <div class="cb c-res step" data-step="6">
-      <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-search"/></svg></span><div><b>Risultato della ricerca</b><p>Il software esegue la ricerca e incolla il risultato in fondo allo stesso testo.</p></div></div>
+      <div class="cb-h"><span class="cb-n"><svg class="ico"><use href="#i-search"/></svg></span><div><b>Risultato della ricerca</b><p>Il software fa la ricerca e incolla i risultati in fondo allo stesso testo.</p></div></div>
       <div class="cb-x"><span class="tk">&lt;|risultato|&gt;</span>[1] Questura di Parma, permessi di soggiorno: moduli, kit postale, appuntamento… [2] Portale immigrazione: come compilare il kit… <span class="flag">estratti di esempio</span></div>
      </div>
      <div class="cb c-ans step" data-step="6">
@@ -675,25 +675,25 @@ aside.notes{display:none}
    </div>
   </div>
  </div>
- <aside class="notes">A sinistra c'è tutto ciò che vediamo noi: una domanda di una riga. A destra, clic dopo clic, ciò che il modello riceve davvero. 1) Le istruzioni di sistema, scritte da chi offre il servizio: ruolo, tono, regole, perfino la data di oggi (ecco come «sa» che giorno è). 2) Le memorie: il modello non ricorda nulla; è il software che salva qualche nota e la reincolla ogni volta. 3) Gli strumenti: solo una descrizione a parole, qui la ricerca web. 4) La nostra domanda, racchiusa tra segnaposto che indicano chi sta parlando: i simboli esatti cambiano da modello a modello. 5) Il segnaposto aperto dell'assistente: da qui il modello fa l'unica cosa che sa fare, continuare il testo parola per parola. Sorpresa: la prima cosa che scrive non è la risposta, ma una richiesta di ricerca. 6) Il software esegue la ricerca e incolla i risultati in fondo allo stesso testo; solo ora il modello risponde, basandosi su ciò che ha appena letto (la risposta qui è un esempio, non una fonte). Il messaggio: il modello vede un unico lungo testo, la nostra domanda è una fetta minuscola, e la sua «memoria» è solo testo reincollato. Questo ciclo «scrivi, usa uno strumento, rileggi» ha un nome: è un agente. Ed è la prossima slide.</aside>
+ <aside class="notes">A sinistra vedete tutto quello che compare sullo schermo: una domanda di una riga. A destra, un clic alla volta, quello che arriva davvero al modello. Primo blocco: le istruzioni di sistema, scritte da chi gestisce il servizio. Dentro c'è perfino la data di oggi: è così che il modello «sa» che giorno è. Secondo: le memorie. Il modello da solo non ricorda niente; è il software che si annota due righe e gliele reincolla davanti ogni volta. Terzo: gli strumenti, descritti a parole. Qui c'è solo la ricerca web. Quarto: la domanda, tra i segnaposto che separano chi parla. Quinto: tocca al modello. Fa l'unica cosa che sa fare, continuare il testo. Sorpresa: non risponde subito, chiede al software di fare una ricerca. Sesto: il software cerca, incolla i risultati in fondo, e solo a quel punto il modello rilegge tutto e scrive la risposta. Quella che vedete è un esempio, non una fonte. Il ciclo «scrivo, uso uno strumento, rileggo» ha un nome: è un agente. Ed è la prossima slide.</aside>
 </section>
 
 <!-- ======================= 6 ======================= -->
 <section class="slide" data-title="Dall'LLM all'Agente" data-scene="agent">
  <div class="tilt">
-  <div class="kicker"><b>06</b> Dall'LLM all'Agente — dare «occhi e mani»</div>
+  <div class="kicker"><b>06</b> Dall'LLM all'Agente</div>
   <h2 class="z1" style="font-size:52px">Cos'è un Agente? Un LLM dotato di <span class="c-jade">Strumenti</span> <span class="soft">(Tool)</span></h2>
-  <p class="lead">Un Agente non è un'IA «più intelligente», ma un LLM a cui abbiamo dato <mark>accesso a strumenti esterni</mark> per agire nel mondo reale.</p>
+  <p class="lead">Un agente non è un modello più intelligente: è lo stesso LLM a cui diamo <mark>strumenti esterni</mark> per lavorare sui nostri file e programmi.</p>
   <div class="s6 p3">
    <div>
     <div class="ptag" style="color:var(--blue)">Solo LLM (chat)</div>
     <div class="head">
-     <span class="pill">Tu chiedi</span>
+     <span class="pill">Fate una domanda</span>
      <svg class="varr" viewBox="0 0 24 42" style="stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"><use href="#i-darr"/></svg>
-     <span class="pill llm">LLM pensa</span>
+     <span class="pill llm">LLM elabora</span>
      <svg class="varr" viewBox="0 0 24 42" style="stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"><use href="#i-darr"/></svg>
      <span class="pill">Risposta</span>
-     <div class="cap">tutto avviene «nella sua testa»</div>
+     <div class="cap">tutto resta chiuso nel modello</div>
     </div>
    </div>
    <div class="p3">
@@ -707,7 +707,7 @@ aside.notes{display:none}
       <path d="M450 170C510 170 500 230 560 230"/>
       <path d="M450 170C510 170 500 322 560 322"/>
      </svg>
-     <span class="pill obj">Tu dai un obiettivo</span>
+     <span class="pill obj">Date un obiettivo</span>
      <div class="orbw"><div class="oring"></div><div class="orb">Agente</div></div>
      <div class="tbox"><div class="bx"><i class="bk"></i><i class="bt"></i><i class="lf"></i><i class="rt"></i><i class="fr"></i><i class="ld"></i></div></div>
      <div class="tbox-cap">cassetta degli attrezzi</div>
@@ -718,9 +718,9 @@ aside.notes{display:none}
     </div>
    </div>
   </div>
-  <div class="keynote step z1" data-step="2"><svg class="ico"><use href="#i-spark"/></svg><p><b>È l'agente stesso a decidere quali strumenti usare</b> per completare il compito, e quando ha raccolto abbastanza informazioni per risponderti.</p></div>
+  <div class="keynote step z1" data-step="2"><svg class="ico"><use href="#i-spark"/></svg><p><b>È l'agente a decidere quali strumenti usare</b> per completare il compito, e quando ha raccolto abbastanza elementi per rispondere.</p></div>
  </div>
- <aside class="notes">Il «loop» l'abbiamo appena visto con un solo strumento, la ricerca web: qui allarghiamo lo sguardo a tutta la cassetta degli attrezzi. Il concetto chiave per chi lavora: prima l'IA poteva solo parlare del lavoro, ora può interagire con gli strumenti del lavoro. Ogni strumento, ricordiamolo, è solo una descrizione in più nel testo che il modello riceve; a eseguirlo è il software intorno. Ponte: vediamo cosa cambia, in concreto, nel lavoro di accoglienza.</aside>
+ <aside class="notes">Il meccanismo l'abbiamo appena visto con un solo strumento, la ricerca web. Qui allarghiamo la cassetta degli attrezzi. La differenza pratica è semplice: prima l'IA poteva solo parlare del nostro lavoro; adesso può aprire documenti, leggere tabelle, preparare bozze. Ricordate però cosa abbiamo visto nella slide precedente: per il modello ogni strumento è solo una descrizione in più dentro il testo. A eseguirlo davvero è il software intorno. Vediamo cosa cambia, in concreto, nel lavoro di accoglienza.</aside>
 </section>
 
 <!-- ======================= 7 ======================= -->
@@ -734,70 +734,70 @@ aside.notes{display:none}
     <div class="col-h"><span class="k"><svg class="ico"><use href="#i-rocket"/></svg></span><h3>Velocizzare<small>Copilota</small></h3></div>
     <div class="col-sub">Alta variabilità, operatore al centro</div>
     <span class="chip readiness c-blue">Da subito, con un po' di pratica</span>
-    <div class="it step" data-step="1"><span class="n">01</span><p>Semplificare testi burocratici e adattarli al profilo del beneficiario.</p></div>
-    <div class="it step" data-step="1" style="transition-delay:.15s"><span class="n">02</span><p>Preparare sintesi multilingue di un iter di accoglienza.</p></div>
-    <div class="it step" data-step="1" style="transition-delay:.3s"><span class="n">03</span><p>Fare brainstorming o bozze per bandi, relazioni e comunicazioni.</p></div>
+    <div class="it step" data-step="1"><span class="n">01</span><p>Riscrivere testi burocratici in modo comprensibile per chi li deve leggere.</p></div>
+    <div class="it step" data-step="1" style="transition-delay:.15s"><span class="n">02</span><p>Preparare sintesi in più lingue di un percorso di accoglienza.</p></div>
+    <div class="it step" data-step="1" style="transition-delay:.3s"><span class="n">03</span><p>Preparare bozze di bandi, relazioni e comunicazioni.</p></div>
    </div>
    <div class="col r">
     <div class="col-h"><span class="k"><svg class="ico"><use href="#i-gear"/></svg></span><h3>Automatizzare<small>Agenti con Tool</small></h3></div>
     <div class="col-sub">Compiti ripetitivi e strutturati</div>
-    <span class="chip readiness c-jade">Richiede configurazione e tutele</span>
+    <span class="chip readiness c-jade">Richiede preparazione e regole</span>
     <div class="it step" data-step="2"><span class="n">01</span><p>Estrarre date, scadenze e dati anagrafici da documenti standard e inserirli in una tabella.</p></div>
     <div class="it step" data-step="2" style="transition-delay:.15s"><span class="n">02</span><p>Smistare richieste ricorrenti consultando le FAQ interne dell'associazione.</p></div>
-    <div class="it step" data-step="2" style="transition-delay:.3s"><span class="n">03</span><p>Compilare automaticamente bozze di reportistica periodica dai fogli di lavoro.</p></div>
+    <div class="it step" data-step="2" style="transition-delay:.3s"><span class="n">03</span><p>Preparare bozze di report periodici partendo dai fogli di lavoro.</p></div>
    </div>
   </div>
  </div>
- <aside class="notes">Chiedere eventualmente al pubblico: «Qual è oggi il compito più ripetitivo che vi ruba tempo alla relazione con le persone?» Ponte: molti esempi da copilota sono linguistici (semplificare, sintetizzare, tradurre), ed è proprio sulle lingue che serve un'attenzione particolare.</aside>
+ <aside class="notes">Conviene distinguere due modi di lavorare. A sinistra c'è il copilota: compiti sempre diversi, dove l'operatore resta al timone e usa il modello per risparmiare fatica. Si può iniziare subito, basta un po' di pratica. A destra c'è l'automazione vera e propria, con agenti e strumenti collegati: ha senso solo sui compiti ripetitivi, e richiede preparazione e regole chiare prima di partire. Una domanda per voi: qual è il compito ripetitivo che oggi vi porta via più tempo? Intanto notate che quasi tutto quello che c'è a sinistra è lavoro sui testi, a volte in più lingue. Ed è proprio sulle lingue che serve un'attenzione particolare.</aside>
 </section>
 
 <!-- ======================= 8 ======================= -->
 <section class="slide" data-title="Lingue e traduzione">
  <div class="tilt">
-  <div class="kicker"><b>08</b> Un tema cruciale per noi — Lingue e traduzione</div>
+  <div class="kicker"><b>08</b> Lingue e traduzione</div>
   <h2 class="z1">Non tutte le lingue sono uguali per un LLM</h2>
   <p class="lead" style="font-size:27px">Più una lingua è presente nei dati di addestramento, <mark>più il modello è preciso e affidabile</mark>.</p>
   <div class="s5 p3">
    <div class="tiers">
     <div class="sigcap">presenza nei dati: da alta a bassa</div>
     <div class="rot">
-     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, Italiano, Arabo standard</em></h3><p>Gli LLM sono ormai a livelli altissimi, spesso superiori ai traduttori classici.</p></div></div>
-     <div class="tier step" data-step="2"><div class="sig l2"><i></i><i></i><i></i></div><div><h3>Dialetti e parlato informale <em>Darija, tunisino, egiziano, levantino</em></h3><p><strong class="c-blue">Nettamente meglio gli LLM</strong>: capiscono il contesto e il parlato reale dove i traduttori classici falliscono.</p></div></div>
-     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, Dari, Tigrino, Somalo</em></h3><p><strong class="c-red">Attenzione!</strong> Rischio di «allucinazioni fluide»: frasi eleganti ma imprecise o contaminate da lingue vicine. Qui i traduttori dedicati (es. Google Translate) restano spesso una base più prudente; su testi legali o sanitari serve il mediatore umano.</p></div></div>
+     <div class="tier step" data-step="1"><div class="sig l3"><i></i><i></i><i></i></div><div><h3>Lingue ad alte risorse <em>Inglese, italiano, arabo standard</em></h3><p>Risultati molto buoni, spesso migliori dei traduttori classici.</p></div></div>
+     <div class="tier step" data-step="2"><div class="sig l2"><i></i><i></i><i></i></div><div><h3>Dialetti e parlato informale <em>Darija, tunisino, egiziano, levantino</em></h3><p><strong class="c-blue">Qui gli LLM stravincono:</strong> capiscono il contesto e il parlato vero, dove i traduttori classici si perdono.</p></div></div>
+     <div class="tier warn step" data-step="3"><div class="sig l1"><i></i><i></i><i></i></div><div><h3><svg class="ico" style="vertical-align:-3px;display:inline-block;margin-right:6px"><use href="#i-warn"/></svg>Lingue a basse risorse <em>Pashto, dari, tigrino, somalo</em></h3><p><strong class="c-red">Occhio:</strong> il rischio sono gli errori travestiti da frasi eleganti, o mescolati con lingue vicine. I traduttori dedicati (es. Google Translate) restano spesso una base più prudente; su testi legali o sanitari serve il mediatore.</p></div></div>
     </div>
    </div>
    <div class="super step z2" data-step="4">
-    <div class="ptitle"><span style="display:flex;gap:8px;align-items:center"><svg class="ico" style="font-size:20px"><use href="#i-spark"/></svg>Il vero superpotere</span></div>
-    <h3>Mediazione linguistica prima della traduzione</h3>
+    <div class="ptitle"><span style="display:flex;gap:8px;align-items:center"><svg class="ico" style="font-size:20px"><use href="#i-spark"/></svg>L'uso più utile</span></div>
+    <h3>Prima semplificare, poi tradurre</h3>
     <div class="pipe">
      <div class="pp"><span class="k"><svg class="ico"><use href="#i-dense"/></svg></span><p>Prendi questa <b>lettera burocratica</b></p></div>
      <div class="pa"></div>
-     <div class="pp"><span class="k"><svg class="ico"><use href="#i-simple"/></svg></span><p>riscrivila in <b>italiano semplicissimo</b></p></div>
+     <div class="pp"><span class="k"><svg class="ico"><use href="#i-simple"/></svg></span><p>riscrivila in <b>italiano semplice</b></p></div>
      <div class="pa"></div>
      <div class="pp"><span class="k"><svg class="ico"><use href="#i-chat"/></svg></span><p>poi traducila in arabo con <b>tono accogliente</b></p></div>
     </div>
    </div>
   </div>
  </div>
- <aside class="notes">Richiamare il pre-training: il modello è bravo dove ha letto tanto, e per molte lingue ha letto pochissimo. Ricordare anche che sui compiti molto complessi l'inglese resta leggermente avvantaggiato perché gran parte del post-training avviene in inglese. Per documenti legali o sanitari delicati in lingue a basse risorse, il mediatore umano resta insostituibile. È un primo esempio della regola che chiude l'incontro: lo strumento aiuta, la persona decide.</aside>
+ <aside class="notes">Vi ricordate il grafico del pre-training? Il modello sa fare bene quello che ha letto tanto. In inglese, italiano o arabo standard ha letto moltissimo, e si vede. Sui dialetti — darija, egiziano, tunisino — sorprende: capisce il parlato vero molto meglio dei traduttori tradizionali. Ma su pashto, dari, tigrino o somalo ha visto pochissimo materiale. Il guaio è che non balbetta: scrive frasi scorrevoli, apparentemente perfette, ma sbagliate o contaminate da altre lingue. Lì un traduttore dedicato resta una base più prudente, e su atti legali o sanitari non si tocca il mediatore umano. Ricordate anche che sui ragionamenti più complessi l'inglese resta un po' avvantaggiato. In compenso, il passaggio a destra funziona benissimo: prima far semplificare il burocratese in italiano, poi tradurre.</aside>
 </section>
 
 <!-- ======================= 9 ======================= -->
-<section class="slide" data-title="La Regola d'Oro">
+<section class="slide" data-title="La regola d'oro">
  <div class="tilt">
   <div class="s8 p3">
    <div class="kicker"><b>09</b> La regola d'oro</div>
    <h2 class="z2">La tecnologia esegue, <span class="c-blue">le persone decidono</span></h2>
-   <p class="big z1">Gli agenti gestiscono la complessità meccanica per <mark>restituire tempo alla relazione umana.</mark></p>
+   <p class="big z1">Gli strumenti sbrigano il lavoro meccanico, per <mark>lasciare più tempo alle persone.</mark></p>
    <div class="rules p3">
-    <div class="rule step" data-step="1" style="--c:var(--red)"><div class="k"><svg class="ico"><use href="#i-lock"/></svg></div><h3>Privacy prima di tutto</h3><p>Mai inserire nomi reali, codici fiscali, dati sanitari o storie riconoscibili su strumenti pubblici non protetti: anonimizzare sempre o usare ambienti dedicati.</p></div>
-    <div class="rule step" data-step="1" style="--c:var(--blue);transition-delay:.18s"><div class="k"><svg class="ico"><use href="#i-eye"/></svg></div><h3>Verifica umana sempre</h3><p>L'agente prepara la bozza ed estrae i dati; l'operatore controlla e valida prima di inviare o decidere.</p></div>
-    <div class="rule step" data-step="1" style="--c:var(--jade);transition-delay:.36s"><div class="k"><svg class="ico"><use href="#i-people"/></svg></div><h3>La relazione non si automatizza</h3><p>Empatia, ascolto, valutazione di casi vulnerabili e responsabilità etica restano al 100% umani.</p></div>
+    <div class="rule step" data-step="1" style="--c:var(--red)"><div class="k"><svg class="ico"><use href="#i-lock"/></svg></div><h3>Privacy prima di tutto</h3><p>Mai incollare nomi reali, codici fiscali, dati sanitari o storie riconoscibili in chat pubbliche: o si anonimizza prima, o si usano ambienti autorizzati.</p></div>
+    <div class="rule step" data-step="1" style="--c:var(--blue);transition-delay:.18s"><div class="k"><svg class="ico"><use href="#i-eye"/></svg></div><h3>Controllo umano, sempre</h3><p>L'agente prepara la bozza o estrae i dati; a controllare e confermare prima di inviare resta sempre l'operatore.</p></div>
+    <div class="rule step" data-step="1" style="--c:var(--jade);transition-delay:.36s"><div class="k"><svg class="ico"><use href="#i-people"/></svg></div><h3>La relazione non si automatizza</h3><p>Ascolto, giudizio sui casi delicati e responsabilità delle scelte non si delegano a un software.</p></div>
    </div>
-   <div class="qa step" data-step="2"><svg class="ico"><use href="#i-q"/></svg>Domande, dubbi e idee pratiche per CIAC?</div>
+   <div class="qa step" data-step="2"><svg class="ico"><use href="#i-q"/></svg>Domande, obiezioni, idee da provare in CIAC?</div>
   </div>
  </div>
- <aside class="notes">Concludere aprendo la discussione su quali piccoli esperimenti sicuri si potrebbero fare già dalla prossima settimana.</aside>
+ <aside class="notes">Chiudiamo con l'unica regola che conta davvero: lo strumento fa il lavoro meccanico, la responsabilità resta nostra. Vale per i dati delle persone, vale per ogni bozza prima che esca, vale soprattutto per la relazione. Adesso sentiamo voi: che dubbi avete, dove vedete i rischi, e quale piccolo esperimento sicuro avrebbe senso provare già la settimana prossima?</aside>
 </section>
 
 </div>
@@ -1084,7 +1084,7 @@ var ctxScene = (function(){
   var callEl = document.getElementById("cxCall"), ansEl = document.getElementById("cxAns");
   var countEl = document.getElementById("cxCount"), pctEl = document.getElementById("cxPct");
   var CALL = 'ricerca_web("permesso di soggiorno Parma procedura Questura")';
-  var ANS = "Secondo le fonti trovate, di solito: kit postale spedito da un ufficio postale abilitato, poi appuntamento in Questura a Parma per le impronte. Verifica sempre sul sito ufficiale.";
+  var ANS = "Di solito: kit postale, poi appuntamento in Questura per le impronte. Controlla sempre sul sito ufficiale.";
   /* illustrative word counts of each part of the text, by step */
   var WORDS = [14, 1814, 1934, 2184, 2184, 2192, 3137];
   try {
